@@ -1,0 +1,65 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!78 &1
+TagManager:
+  serializedVersion: 2
+  tags:
+  - Item
+  - Interactive
+  - openable
+  - Teleport
+  - circuitPrefabs
+  - Number
+  - MultipleInteractions
+  - Character
+  - DialogueManager
+  - "\u9053\u5177\u4ECB\u7ECD\u6846"
+  layers:
+  - Default
+  - TransparentFX
+  - Ignore Raycast
+  - Scene
+  - Water
+  - UI
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  m_SortingLayers:
+  - name: Default
+    uniqueID: 0
+    locked: 0
+  - name: back
+    uniqueID: 421823047
+    locked: 0
+  - name: mid
+    uniqueID: 826748131
+    locked: 0
+  - name: front
+    uniqueID: 362349773
+    locked: 0
+  - name: fronter
+    uniqueID: 69753583
+    locked: 0

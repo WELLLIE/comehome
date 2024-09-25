@@ -1,0 +1,114 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fa5e0b2fae6db414b80354f4bc6a214b, type: 3}
+  m_Name: ItemDataList_SO
+  m_EditorClassIdentifier: 
+  ItemDetailsLists:
+  - itemName: 2
+    itemSprits: {fileID: 21300000, guid: 58f866775a9cd7349b314583a9228bed, type: 3}
+    itemText: cup
+  - itemName: 1
+    itemSprits: {fileID: 21300000, guid: 733ecd72e5bd0c44ebc254b966fae3f6, type: 3}
+    itemText: Hydrant
+  - itemName: 3
+    itemSprits: {fileID: 21300000, guid: 6ff1223c7fe6a734f9d62526eeb76419, type: 3}
+    itemText: HotWater
+  - itemName: 4
+    itemSprits: {fileID: 21300000, guid: cc531e76897e77943bfa1e9842021bf5, type: 3}
+    itemText: ColdWater
+  - itemName: 5
+    itemSprits: {fileID: 21300000, guid: 29b3aed07ba18da45b27c959c824e1e2, type: 3}
+    itemText: WarmWater
+  - itemName: 6
+    itemSprits: {fileID: 21300000, guid: 79d48c7a57712154eb75ee531559856d, type: 3}
+    itemText: Eart
+  - itemName: 7
+    itemSprits: {fileID: 21300000, guid: f86ab5d7ed48c3747a347f8a6dd62ef5, type: 3}
+    itemText: Manyfish
+  - itemName: 8
+    itemSprits: {fileID: 21300000, guid: 140be1e42fafbff4f87f44a1e0c508c5, type: 3}
+    itemText: Fish
+  - itemName: 9
+    itemSprits: {fileID: 21300000, guid: 228a50a6485d4d545bc48b56d6ecdac4, type: 3}
+    itemText: Strike Desk
+  - itemName: 10
+    itemSprits: {fileID: 21300000, guid: c3d8f703c22e5d4499e0d987efd00b1f, type: 3}
+    itemText: Coarse Smoke
+  - itemName: 11
+    itemSprits: {fileID: 21300000, guid: 64aa00eaf46543d47b69e9fea1cc5289, type: 3}
+    itemText: Small Cigar
+  - itemName: 12
+    itemSprits: {fileID: 21300000, guid: c14dd7a72aa750740a32a271b2e7c4e7, type: 3}
+    itemText: Purse
+  - itemName: 14
+    itemSprits: {fileID: 21300000, guid: f0dff72007f5d8940b532dc13999900c, type: 3}
+    itemText: Empty Ice Cream
+  - itemName: 15
+    itemSprits: {fileID: 21300000, guid: 666167b66c0db814083c6f3e629726c0, type: 3}
+    itemText: Pure Milk
+  - itemName: 16
+    itemSprits: {fileID: 21300000, guid: 48d2093a21c6ddf4c82255627fec1a9f, type: 3}
+    itemText: Bean Curd
+  - itemName: 17
+    itemSprits: {fileID: 21300000, guid: 5d5aed8b6a0ab274aa4c28b360c93855, type: 3}
+    itemText: Egg
+  - itemName: 18
+    itemSprits: {fileID: 21300000, guid: 0eb84e2c21b0d274486a47a5a18e0058, type: 3}
+    itemText: Scallion
+  - itemName: 19
+    itemSprits: {fileID: 21300000, guid: 895c80b339e1499438cbadf78ffa59de, type: 3}
+    itemText: Sugar
+  - itemName: 20
+    itemSprits: {fileID: 21300000, guid: d92eab91848c8b54482612e263df379a, type: 3}
+    itemText: Ice Cream
+  - itemName: 21
+    itemSprits: {fileID: 21300000, guid: 23085d1443b8a5441babe81bd37dc2bd, type: 3}
+    itemText: Fishbroth
+  - itemName: 22
+    itemSprits: {fileID: 21300000, guid: 83248fdf6c93b8c4a86571282dd17e49, type: 3}
+    itemText: Dart 1
+  - itemName: 23
+    itemSprits: {fileID: 21300000, guid: 83248fdf6c93b8c4a86571282dd17e49, type: 3}
+    itemText: Dart 2
+  - itemName: 24
+    itemSprits: {fileID: 21300000, guid: 83248fdf6c93b8c4a86571282dd17e49, type: 3}
+    itemText: Dart 3
+  - itemName: 25
+    itemSprits: {fileID: 21300000, guid: 0d66fb6144b27074da043463cb4814ba, type: 3}
+    itemText: Dice
+  - itemName: 26
+    itemSprits: {fileID: 21300000, guid: 21dd58e3ccf589f4098eee296993e401, type: 3}
+    itemText: Dicecups
+  - itemName: 27
+    itemSprits: {fileID: 21300000, guid: 9a3add708102fbb4dae4c5376bb9af55, type: 3}
+    itemText: Chip
+  - itemName: 28
+    itemSprits: {fileID: 21300000, guid: 5dec723bea479ed4f89dfa5cb24c261c, type: 3}
+    itemText: Fishingrod
+  - itemName: 29
+    itemSprits: {fileID: 21300000, guid: 6bea5bf5078e3514db05128f7a284b75, type: 3}
+    itemText: FishinglIne
+  - itemName: 30
+    itemSprits: {fileID: 21300000, guid: b843058a29b98234da03b36bc5392baa, type: 3}
+    itemText: Fishhook
+  - itemName: 31
+    itemSprits: {fileID: 21300000, guid: 72f105d36191f75488a29c45bf06a503, type: 3}
+    itemText: Sauage
+  - itemName: 32
+    itemSprits: {fileID: 21300000, guid: 0701859c57e5a8542a7e91b19678ae0b, type: 3}
+    itemText: Mouse
+  - itemName: 33
+    itemSprits: {fileID: 21300000, guid: 7cebc95771ce3d342b891ef935445641, type: 3}
+    itemText: Money
+  - itemName: 34
+    itemSprits: {fileID: 21300000, guid: d887a92d87712fd4288765c7b3aadb94, type: 3}
+    itemText: Phone

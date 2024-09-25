@@ -1,0 +1,18 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 975a36183daee124184fa7827c606ec4, type: 3}
+  m_Name: Finish
+  m_EditorClassIdentifier: 
+  dialogueList:
+  - "\u5973\u4EBA\uFF1A\u8FD8\u662F\u6E29\u6C34\u9002\u5408\u6211\u3002"
+  - "Z\uFF1A\u6240\u4EE5\u6211\u7684\u8239\u7968\u6709\u4EC0\u4E48\u529E\u6CD5\u5417?"
+  - "\u5973\u4EBA\uFF1A\u81EA\u5DF1\u770B\uFF0C\u4E0B\u9762\u6709\u670D\u52A1\u53F0\u89C4\u5219\u3002\u53BB\u63A7\u5236\u5BA4\u627E\u8239\u957F\u53BB\uFF0C\u522B\u627E\u6211\u3002"

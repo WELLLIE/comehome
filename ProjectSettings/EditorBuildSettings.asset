@@ -1,0 +1,167 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1045 &1
+EditorBuildSettings:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Scenes:
+  - enabled: 1
+    path: Assets/Scenes/persistent_Profiles/persistent.unity
+    guid: 2cda990e2423bbf4892e6590ba056729
+  - enabled: 1
+    path: "Assets/Scenes/\u754C\u9762.unity"
+    guid: 1e5d43c7c3fd53c47a016dae848e9c42
+  - enabled: 1
+    path: "Assets/Scenes/\u4ECB\u7ECD\u9875\u9762.unity"
+    guid: 597a64bfb8b62be4e9d9d7922e9750e4
+  - enabled: 1
+    path: Assets/Scenes/MiniGame/MiniGameH310.unity
+    guid: d2bc74112b5f0d84da74cedce19b916c
+  - enabled: 1
+    path: Assets/Scenes/MiniGame/MiniGameH311.unity
+    guid: 3728e2f960d166e4486b48b438a79bf8
+  - enabled: 1
+    path: Assets/Scenes/MiniGame/MiniGameH312.unity
+    guid: 1ff9fd16fafbf484da2fe94248bf0650
+  - enabled: 1
+    path: Assets/Scenes/MiniGame/MiniGameH313.unity
+    guid: a2bd7a74bacba4c499c750e85dc1e38f
+  - enabled: 1
+    path: Assets/Scenes/MiniGame/MiniGameH41.unity
+    guid: df5c419ada04510499ed6410e60ee3be
+  - enabled: 1
+    path: Assets/Scenes/MiniGame/MiniGameH51.unity
+    guid: 53089e4cbc426054c98a30171c9175ac
+  - enabled: 1
+    path: "Assets/Scenes/MiniGame/MiniGame\u4E4B\u540E\u518D\u53D6\u540D.unity"
+    guid: 7cf7fb566713acd45b9c3ffa15325563
+  - enabled: 1
+    path: "Assets/Scenes/\u63A5\u5F85\u5927\u5385\u5F00\u59CB.unity"
+    guid: 66cfbc9fade55234595671f5527d4671
+  - enabled: 1
+    path: "Assets/Scenes/\u63A5\u5F85\u5927\u5385.unity"
+    guid: 1f905a8de3afe9241b627ee50a304241
+  - enabled: 1
+    path: "Assets/Scenes/\u7532\u677F.unity"
+    guid: f761f221c9cdfe146a1964cd6154a4b3
+  - enabled: 1
+    path: "Assets/Scenes/\u7532\u677F11.unity"
+    guid: fdb1efa248c59bd4296796c17721c9b4
+  - enabled: 1
+    path: "Assets/Scenes/\u7532\u677F2.unity"
+    guid: 9e5e58235f02bb1408be954285043e90
+  - enabled: 1
+    path: "Assets/Scenes/\u63A7\u5236\u5BA42.unity"
+    guid: 747d667977f00954fa30a80c10c86f80
+  - enabled: 1
+    path: "Assets/Scenes/\u63A7\u5236\u5BA41.unity"
+    guid: 5ce578f358288a1468de8d0263623ca0
+  - enabled: 1
+    path: "Assets/Scenes/\u63A7\u5236\u5BA411.unity"
+    guid: 4621a203c55d40d47bee08cd26ea413f
+  - enabled: 1
+    path: "Assets/Scenes/\u63A7\u5236\u5BA412.unity"
+    guid: ad90eeb5cda5d5c40aa72496cefc70f4
+  - enabled: 1
+    path: "Assets/Scenes/\u8001\u5976\u5976\u623F\u95F41.unity"
+    guid: f2629ab0bab2db246acfdf167983c6ee
+  - enabled: 1
+    path: "Assets/Scenes/\u8001\u5976\u5976\u623F\u95F42.unity"
+    guid: 47b432cd56a922d43ac608e6f367eb82
+  - enabled: 1
+    path: "Assets/Scenes/\u8001\u5976\u5976\u623F\u95F422.unity"
+    guid: 4689b735175c5e74cac622878ed21aaa
+  - enabled: 1
+    path: "Assets/Scenes/\u8D70\u5ECA.unity"
+    guid: a259b40c0a94fa443ab026cbb8b58c66
+  - enabled: 1
+    path: "Assets/Scenes/\u8D70\u5ECA2.unity"
+    guid: 44c886a461f5b0e46bb6a9e3895e38f7
+  - enabled: 1
+    path: "Assets/Scenes/\u8D70\u5ECA4.unity"
+    guid: b7f4870e8b9057b47ac2ca3cf7cbe0e0
+  - enabled: 1
+    path: "Assets/Scenes/\u4E3B\u89D2\u623F\u95F42.unity"
+    guid: 0377291f9eb268f468af7c53979787f9
+  - enabled: 1
+    path: "Assets/Scenes/\u4E3B\u89D2\u623F\u95F41.unity"
+    guid: 4952c38be0b8723469d85b4ba0625094
+  - enabled: 1
+    path: "Assets/Scenes/\u53A8\u623F1.unity"
+    guid: 1d900f8dd4297974ab8c8adb38f7913b
+  - enabled: 1
+    path: "Assets/Scenes/\u53A8\u623F11.unity"
+    guid: 61355e893d32c9449a1cbfcfae57e3d9
+  - enabled: 1
+    path: "Assets/Scenes/\u53A8\u623F12.unity"
+    guid: cb8e786045d843f4ab992a16fcc76de7
+  - enabled: 1
+    path: "Assets/Scenes/\u53A8\u623F2.unity"
+    guid: 27ee12c36e30bd04f96332a997ce03b2
+  - enabled: 0
+    path: 
+    guid: 409d134744d9f96498b5037fb4b48071
+  - enabled: 1
+    path: "Assets/Scenes/\u673A\u5668\u653E\u5927.unity"
+    guid: 3268a3c81549ab8458370ebbedfe805d
+  - enabled: 1
+    path: "Assets/Scenes/\u697C\u68AF1.unity"
+    guid: dba5661d99c289649a3966cafe9bfb03
+  - enabled: 1
+    path: "Assets/Scenes/\u697C\u68AF2.unity"
+    guid: 51a00d2455a76474aa1d1de9b8dcaabe
+  - enabled: 1
+    path: "Assets/Scenes/\u697C\u68AF3.unity"
+    guid: 83bd4d22a4e895446bc73595c552bc07
+  - enabled: 1
+    path: "Assets/Scenes/\u697C\u68AF4.unity"
+    guid: 6bf7c2c68743c0f4f875ea23a0338d2a
+  - enabled: 1
+    path: "Assets/Scenes/\u8D85\u5E021.unity"
+    guid: 7aa95fa1a10c681499fcdfee2b51e241
+  - enabled: 1
+    path: "Assets/Scenes/\u8D85\u5E022.unity"
+    guid: 9754bf9071352d7439396373eae965b2
+  - enabled: 1
+    path: "Assets/Scenes/\u5A31\u4E50\u5BA43.unity"
+    guid: 8f5510d7e56849a41b24619d51b386e3
+  - enabled: 1
+    path: "Assets/Scenes/\u5A31\u4E50\u5BA42.unity"
+    guid: ba4d51b3b3e66dc4c8e19dcab976a398
+  - enabled: 1
+    path: "Assets/Scenes/\u5A31\u4E50\u5BA421.unity"
+    guid: 25f1e88e14f777646b6b995af2ad7496
+  - enabled: 1
+    path: "Assets/Scenes/\u5A31\u4E50\u5BA422.unity"
+    guid: e1a1c897efdedee4d9630263ac763a9e
+  - enabled: 1
+    path: "Assets/Scenes/\u5A31\u4E50\u5BA423.unity"
+    guid: c272278a93570d744bbabd9d5da98630
+  - enabled: 1
+    path: "Assets/Scenes/\u5A31\u4E50\u5BA41.unity"
+    guid: 4299c63792ef82d4288467359156890b
+  - enabled: 1
+    path: "Assets/Scenes/\u5A31\u4E50\u5BA411.unity"
+    guid: 2ea288ed98394134080f2c8105b6e739
+  - enabled: 1
+    path: "Assets/Scenes/\u9910\u53851.unity"
+    guid: e04f15cd327aec146a0e2338b3e85ecf
+  - enabled: 1
+    path: "Assets/Scenes/\u9910\u53852.unity"
+    guid: 42570b75f082ea643b67c1aad90fc458
+  - enabled: 1
+    path: "Assets/Scenes/\u9910\u53853.unity"
+    guid: b699fd7cbb2758b4caadee7761101e84
+  - enabled: 1
+    path: "Assets/Scenes/\u8D85\u5E02\u5916\u95E8.unity"
+    guid: cd5081ef63b5fb947af4160ace06a523
+  - enabled: 1
+    path: "Assets/Scenes/\u5A31\u4E50\u5BA4\u5916\u95E8.unity"
+    guid: 999a09f6f47fa5e44b7eaac5e0512371
+  - enabled: 1
+    path: "Assets/Scenes/\u5A31\u4E50\u5BA4\u5185\u95E8.unity"
+    guid: c6e403397f054f44f99e0ae2a5308791
+  - enabled: 1
+    path: "Assets/Scenes/\u53A8\u623F\u5916\u95E8.unity"
+    guid: 550939d16937eff4ca214764efc1d03a
+  m_configObjects: {}

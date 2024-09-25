@@ -1,0 +1,118 @@
+using System.Collections;
+using System.Collections.Generic;
+using UnityEngine;
+using UnityEngine.UI;
+using UnityEngine.EventSystems;
+
+public class SlotUI : MonoBehaviour, IPointerClickHandler//, IPointerEnterHandler, IPointerExitHandler
+{
+    
+
+    public Image ItemImage;
+
+//    public itemTooltip tooltip;
+
+    public ItemDetails currentItem;//
+
+    public ItemDetails phone;//
+
+    public GameObject Onclick;
+    public GameObject Onclick2;
+
+    private bool isTalking;//
+
+    private bool GamePlay;
+
+    private bool isSelected;
+    /*private void Start()
+    {
+        isTalking = false;
+        GamePlay = true;
+    }*/
+
+    private void OnEnable()
+    {
+        isTalking = false;
+        GamePlay = true;
+        //注册
+        EventHandler.TalkingEvent += OnCallTalkingEvent;
+        EventHandler.GameStateChangeEvent += OnGameStateChangeEvent;
+    }
+    private void OnDisable()
+    {
+        EventHandler.TalkingEvent -= OnCallTalkingEvent;
+        EventHandler.GameStateChangeEvent -= OnGameStateChangeEvent;
+    }
+
+    private void OnGameStateChangeEvent(GameState state)
+    {
+        GamePlay = GameState.GamePlay == state;
+    }
+
+    private void OnCallTalkingEvent(TalkingState state)//
+    {
+        isTalking = TalkingState.isTalking == state;
+    }
+    public void SetItem(ItemDetails itemDetails)
+    {
+        //Debug.Log("1");
+        currentItem = itemDetails;
+        this.gameObject.SetActive(true);
+        ItemImage.sprite = itemDetails.itemSprits;
+        ItemImage.SetNativeSize();
+    }
+
+    public void SetEmpty()
+    {
+        isSelected = false;
+        this.gameObject.SetActive(false);
+    }
+
+    public void OnChangeItem()//
+    {
+        if (isSelected)
+        {
+            isSelected = false;
+            Onclick.SetActive(true);//
+            EventHandler.CallItemSelectedEvent(currentItem, isSelected);
+        }
+    }
+    
+    public void OnPointerClick(PointerEventData eventData)
+    {
+        if (eventData.button == PointerEventData.InputButton.Left)
+        {
+            OnLeftClick();
+        }
+        else if (eventData.button == PointerEventData.InputButton.Right)
+        {
+            OnRightClick();
+        } 
+    }
+
+    private void OnRightClick()
+    {
+        if (!isTalking && GamePlay)
+        {
+            EventHandler.CallIntroduceItem(currentItem);
+            EventHandler.CallIntroduction(Introduction.yes);//用来防止打开介绍时侯游戏对象被点击
+        }
+    }
+
+    private void OnLeftClick()
+    {
+        if (!isTalking && GamePlay)
+        {
+            isSelected = !isSelected;
+            EventHandler.CallItemSelectedEvent(currentItem, isSelected);
+            Onclick.SetActive(!isSelected);//
+            Onclick2.SetActive(isSelected);
+        }
+        
+    }
+
+    /*ublic void OnPointerExit(PointerEventData eventData)
+    {
+        //tooltip.gameObject.SetActive(false);
+    }*/
+}

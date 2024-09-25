@@ -1,0 +1,4 @@
+repository "our game (2)@wechat_os_qy0xk3gtzwpfxcpxkdmx00tma@cloud.cn"
+  path "/"
+    br "/main"
+    co "/main"
