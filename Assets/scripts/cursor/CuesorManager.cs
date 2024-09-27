@@ -1,10 +1,10 @@
-using System.Collections;
+ï»¿using System.Collections;
 using System.Collections.Generic;
 //using UnityEditor.AssetImporters;
 //using UnityEditor.U2D.Path.GUIFramework;
 using UnityEngine;
 
-//ÎÒÄÜ²»ÄÜÔÚÕâÀïÈ¥ÅĞ¶ÏÄÜ²»ÄÜ½»»¥
+//æˆ‘èƒ½ä¸èƒ½åœ¨è¿™é‡Œå»åˆ¤æ–­èƒ½ä¸èƒ½äº¤äº’
 public class CuesorManager : MonoBehaviour
 {
 //    public RectTransform hand;
@@ -22,7 +22,7 @@ public class CuesorManager : MonoBehaviour
 
     private void OnEnable()
     {
-        //×¢²á
+        //æ³¨å†Œ
         EventHandler.ItemSelectedEvent += OnItemSelectedEvent;
         EventHandler.ItemUseEvent += OnItemUseEvent;
         EventHandler.GameStateChangeEvent += OnGameStateChangeEvent;//
@@ -99,14 +99,14 @@ public class CuesorManager : MonoBehaviour
                 else
                     interactive?.EmptyClicked();
                 break;
-            case "Character"://Á½ÕßµÄ½Å±¾¶¼Ò»Ñù
+            case "Character"://ä¸¤è€…çš„è„šæœ¬éƒ½ä¸€æ ·
                 var character = ClickObject.GetComponent<Character>();
                 if (holdItem)
                     character?.CheckItem(currentItem);//
                 else
                     character?.EmptyClicked();
                 break;
-            case "MultipleInteractions"://Á½ÕßµÄ½Å±¾¶¼Ò»Ñù
+            case "MultipleInteractions"://ä¸¤è€…çš„è„šæœ¬éƒ½ä¸€æ ·
                 var multipleInteractions = ClickObject.GetComponent<MultipleInteractions>();
                 if (holdItem)
                     multipleInteractions?.FirstCheck(currentItem);//
@@ -121,20 +121,20 @@ public class CuesorManager : MonoBehaviour
                 break;
             case "Number":
                 var number = ClickObject.GetComponent<Number>();
-                number?.EmptyClick(); 
+                //number?.EmptyClick(); 
                 break;
             case "DialogueManager":
                 var dialogue = ClickObject.GetComponent<DialogueManager>();
                 dialogue?.DisplayNextSentence();
                 break;
-            //case "µÀ¾ß½éÉÜ¿ò":
-              //  Debug.Log("ÄãÕıÔÚ¿´µÀ¾ß");
+            //case "é“å…·ä»‹ç»æ¡†":
+              //  Debug.Log("ä½ æ­£åœ¨çœ‹é“å…·");
               //  break;
         }
     }
 
 
-    //¼ì²âµã»÷ÆÁÄ»µÄÅö×²Ìå
+    //æ£€æµ‹ç‚¹å‡»å±å¹•çš„ç¢°æ’ä½“
     private Collider2D ObjectMouthPosition()
     {
         return Physics2D.OverlapPoint(MouthWorldPosition);

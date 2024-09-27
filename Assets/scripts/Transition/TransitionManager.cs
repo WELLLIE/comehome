@@ -4,7 +4,7 @@ using Unity.VisualScripting;
 using UnityEngine;
 using UnityEngine.SceneManagement;
 
-public class TransitionManager : Singleton<TransitionManager> 
+public class TransitionManager : Singleton<TransitionManager>
 {
     public SceneName StartScene;
 
@@ -19,13 +19,13 @@ public class TransitionManager : Singleton<TransitionManager>
         StartCoroutine(TransitionToScene(SceneName.Empty, StartScene));
     }
 
-    public void Transition(SceneName from,SceneName to)
+    public void Transition(SceneName from, SceneName to)
     {
-        if(!isFade)
-        StartCoroutine(TransitionToScene(from, to));
+        if (!isFade)
+            StartCoroutine(TransitionToScene(from, to));
     }
 
-    private IEnumerator TransitionToScene(SceneName sfrom,SceneName sto)
+    private IEnumerator TransitionToScene(SceneName sfrom, SceneName sto)
     {
         string from = sfrom.ToString();
         string to = sto.ToString();
@@ -36,9 +36,9 @@ public class TransitionManager : Singleton<TransitionManager>
             yield return SceneManager.UnloadSceneAsync(from);//清除前一个场景
         }
 
-        yield return SceneManager.LoadSceneAsync(to,LoadSceneMode.Additive);//加载另一个场景
+        yield return SceneManager.LoadSceneAsync(to, LoadSceneMode.Additive);//加载另一个场景
 
-        Scene NewScene = SceneManager.GetSceneAt(SceneManager.sceneCount-1);
+        Scene NewScene = SceneManager.GetSceneAt(SceneManager.sceneCount - 1);
         SceneManager.SetActiveScene(NewScene);//激活场景
 
         EventHandler.CallAfterSceneLoadedEvent();
@@ -52,12 +52,12 @@ public class TransitionManager : Singleton<TransitionManager>
 
         fadeCanvasGroup.blocksRaycasts = true;
 
-        float speed = Mathf.Abs(fadeCanvasGroup.alpha - TargetAlpha)/fadeDuration;
+        float speed = Mathf.Abs(fadeCanvasGroup.alpha - TargetAlpha) / fadeDuration;
 
-        while(!Mathf.Approximately(fadeCanvasGroup.alpha, TargetAlpha))
+        while (!Mathf.Approximately(fadeCanvasGroup.alpha, TargetAlpha))
         {
-            fadeCanvasGroup.alpha = Mathf.MoveTowards(fadeCanvasGroup.alpha,TargetAlpha,speed * Time.deltaTime);
-            yield return null; 
+            fadeCanvasGroup.alpha = Mathf.MoveTowards(fadeCanvasGroup.alpha, TargetAlpha, speed * Time.deltaTime);
+            yield return null;
         }
         fadeCanvasGroup.blocksRaycasts = false;
 

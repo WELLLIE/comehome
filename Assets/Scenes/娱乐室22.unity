@@ -169,18 +169,17 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: aabf10f4691a907428d63cfd775327ba, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  zero: {fileID: 21300000, guid: 27f7c6cf369c6eb46a1e2888ad8d9b48, type: 3}
-  one: {fileID: 21300000, guid: 1790d22d32ecdfb42aad5b6a192c9bb3, type: 3}
-  two: {fileID: 21300000, guid: f45f121362c0bba4dbdbc3ae178739e6, type: 3}
-  three: {fileID: 21300000, guid: 67feb827468aafc4685a8f3abe26d09f, type: 3}
-  four: {fileID: 21300000, guid: 2005960bd05824e47b7bc597d8f9a1f4, type: 3}
-  five: {fileID: 21300000, guid: 0730feaf40547eb4a81cd110f704306b, type: 3}
-  six: {fileID: 21300000, guid: d100018d414b23446aac27f06b5d50da, type: 3}
-  seven: {fileID: 21300000, guid: 08e5d04b9cfa5da48a8139a7545583e4, type: 3}
-  eight: {fileID: 21300000, guid: 22b9e194dfd59d645bc9e600c3328de5, type: 3}
-  nine: {fileID: 21300000, guid: 10b529d8ab519474aa1bdada77a28542, type: 3}
-  SpriteRenderer: {fileID: 198135979}
-  currentNumber: 0
+  numberSprites:
+  - {fileID: 21300000, guid: 27f7c6cf369c6eb46a1e2888ad8d9b48, type: 3}
+  - {fileID: 21300000, guid: 1790d22d32ecdfb42aad5b6a192c9bb3, type: 3}
+  - {fileID: 21300000, guid: f45f121362c0bba4dbdbc3ae178739e6, type: 3}
+  - {fileID: 21300000, guid: 67feb827468aafc4685a8f3abe26d09f, type: 3}
+  - {fileID: 21300000, guid: 2005960bd05824e47b7bc597d8f9a1f4, type: 3}
+  - {fileID: 21300000, guid: 0730feaf40547eb4a81cd110f704306b, type: 3}
+  - {fileID: 21300000, guid: d100018d414b23446aac27f06b5d50da, type: 3}
+  - {fileID: 21300000, guid: 08e5d04b9cfa5da48a8139a7545583e4, type: 3}
+  - {fileID: 21300000, guid: 22b9e194dfd59d645bc9e600c3328de5, type: 3}
+  - {fileID: 21300000, guid: 10b529d8ab519474aa1bdada77a28542, type: 3}
   Position: 4
 --- !u!61 &198135978
 BoxCollider2D:
@@ -306,18 +305,17 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: aabf10f4691a907428d63cfd775327ba, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  zero: {fileID: 21300000, guid: 27f7c6cf369c6eb46a1e2888ad8d9b48, type: 3}
-  one: {fileID: 21300000, guid: 1790d22d32ecdfb42aad5b6a192c9bb3, type: 3}
-  two: {fileID: 21300000, guid: f45f121362c0bba4dbdbc3ae178739e6, type: 3}
-  three: {fileID: 21300000, guid: 67feb827468aafc4685a8f3abe26d09f, type: 3}
-  four: {fileID: 21300000, guid: 2005960bd05824e47b7bc597d8f9a1f4, type: 3}
-  five: {fileID: 21300000, guid: 0730feaf40547eb4a81cd110f704306b, type: 3}
-  six: {fileID: 21300000, guid: d100018d414b23446aac27f06b5d50da, type: 3}
-  seven: {fileID: 21300000, guid: 08e5d04b9cfa5da48a8139a7545583e4, type: 3}
-  eight: {fileID: 21300000, guid: 22b9e194dfd59d645bc9e600c3328de5, type: 3}
-  nine: {fileID: 21300000, guid: 10b529d8ab519474aa1bdada77a28542, type: 3}
-  SpriteRenderer: {fileID: 217345151}
-  currentNumber: 0
+  numberSprites:
+  - {fileID: 21300000, guid: 27f7c6cf369c6eb46a1e2888ad8d9b48, type: 3}
+  - {fileID: 21300000, guid: 1790d22d32ecdfb42aad5b6a192c9bb3, type: 3}
+  - {fileID: 21300000, guid: f45f121362c0bba4dbdbc3ae178739e6, type: 3}
+  - {fileID: 21300000, guid: 67feb827468aafc4685a8f3abe26d09f, type: 3}
+  - {fileID: 21300000, guid: 2005960bd05824e47b7bc597d8f9a1f4, type: 3}
+  - {fileID: 21300000, guid: 0730feaf40547eb4a81cd110f704306b, type: 3}
+  - {fileID: 21300000, guid: d100018d414b23446aac27f06b5d50da, type: 3}
+  - {fileID: 21300000, guid: 08e5d04b9cfa5da48a8139a7545583e4, type: 3}
+  - {fileID: 21300000, guid: 22b9e194dfd59d645bc9e600c3328de5, type: 3}
+  - {fileID: 21300000, guid: 10b529d8ab519474aa1bdada77a28542, type: 3}
   Position: 8
 --- !u!61 &217345150
 BoxCollider2D:
@@ -443,18 +441,17 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: aabf10f4691a907428d63cfd775327ba, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  zero: {fileID: 21300000, guid: 27f7c6cf369c6eb46a1e2888ad8d9b48, type: 3}
-  one: {fileID: 21300000, guid: 1790d22d32ecdfb42aad5b6a192c9bb3, type: 3}
-  two: {fileID: 21300000, guid: f45f121362c0bba4dbdbc3ae178739e6, type: 3}
-  three: {fileID: 21300000, guid: 67feb827468aafc4685a8f3abe26d09f, type: 3}
-  four: {fileID: 21300000, guid: 2005960bd05824e47b7bc597d8f9a1f4, type: 3}
-  five: {fileID: 21300000, guid: 0730feaf40547eb4a81cd110f704306b, type: 3}
-  six: {fileID: 21300000, guid: d100018d414b23446aac27f06b5d50da, type: 3}
-  seven: {fileID: 21300000, guid: 08e5d04b9cfa5da48a8139a7545583e4, type: 3}
-  eight: {fileID: 21300000, guid: 22b9e194dfd59d645bc9e600c3328de5, type: 3}
-  nine: {fileID: 21300000, guid: 10b529d8ab519474aa1bdada77a28542, type: 3}
-  SpriteRenderer: {fileID: 284198674}
-  currentNumber: 0
+  numberSprites:
+  - {fileID: 21300000, guid: 27f7c6cf369c6eb46a1e2888ad8d9b48, type: 3}
+  - {fileID: 21300000, guid: 1790d22d32ecdfb42aad5b6a192c9bb3, type: 3}
+  - {fileID: 21300000, guid: f45f121362c0bba4dbdbc3ae178739e6, type: 3}
+  - {fileID: 21300000, guid: 67feb827468aafc4685a8f3abe26d09f, type: 3}
+  - {fileID: 21300000, guid: 2005960bd05824e47b7bc597d8f9a1f4, type: 3}
+  - {fileID: 21300000, guid: 0730feaf40547eb4a81cd110f704306b, type: 3}
+  - {fileID: 21300000, guid: d100018d414b23446aac27f06b5d50da, type: 3}
+  - {fileID: 21300000, guid: 08e5d04b9cfa5da48a8139a7545583e4, type: 3}
+  - {fileID: 21300000, guid: 22b9e194dfd59d645bc9e600c3328de5, type: 3}
+  - {fileID: 21300000, guid: 10b529d8ab519474aa1bdada77a28542, type: 3}
   Position: 1
 --- !u!61 &284198673
 BoxCollider2D:
@@ -752,18 +749,17 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: aabf10f4691a907428d63cfd775327ba, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  zero: {fileID: 21300000, guid: 27f7c6cf369c6eb46a1e2888ad8d9b48, type: 3}
-  one: {fileID: 21300000, guid: 1790d22d32ecdfb42aad5b6a192c9bb3, type: 3}
-  two: {fileID: 21300000, guid: f45f121362c0bba4dbdbc3ae178739e6, type: 3}
-  three: {fileID: 21300000, guid: 67feb827468aafc4685a8f3abe26d09f, type: 3}
-  four: {fileID: 21300000, guid: 2005960bd05824e47b7bc597d8f9a1f4, type: 3}
-  five: {fileID: 21300000, guid: 0730feaf40547eb4a81cd110f704306b, type: 3}
-  six: {fileID: 21300000, guid: d100018d414b23446aac27f06b5d50da, type: 3}
-  seven: {fileID: 21300000, guid: 08e5d04b9cfa5da48a8139a7545583e4, type: 3}
-  eight: {fileID: 21300000, guid: 22b9e194dfd59d645bc9e600c3328de5, type: 3}
-  nine: {fileID: 21300000, guid: 10b529d8ab519474aa1bdada77a28542, type: 3}
-  SpriteRenderer: {fileID: 865097868}
-  currentNumber: 0
+  numberSprites:
+  - {fileID: 21300000, guid: 27f7c6cf369c6eb46a1e2888ad8d9b48, type: 3}
+  - {fileID: 21300000, guid: 1790d22d32ecdfb42aad5b6a192c9bb3, type: 3}
+  - {fileID: 21300000, guid: f45f121362c0bba4dbdbc3ae178739e6, type: 3}
+  - {fileID: 21300000, guid: 67feb827468aafc4685a8f3abe26d09f, type: 3}
+  - {fileID: 21300000, guid: 2005960bd05824e47b7bc597d8f9a1f4, type: 3}
+  - {fileID: 21300000, guid: 0730feaf40547eb4a81cd110f704306b, type: 3}
+  - {fileID: 21300000, guid: d100018d414b23446aac27f06b5d50da, type: 3}
+  - {fileID: 21300000, guid: 08e5d04b9cfa5da48a8139a7545583e4, type: 3}
+  - {fileID: 21300000, guid: 22b9e194dfd59d645bc9e600c3328de5, type: 3}
+  - {fileID: 21300000, guid: 10b529d8ab519474aa1bdada77a28542, type: 3}
   Position: 6
 --- !u!61 &865097867
 BoxCollider2D:
@@ -889,18 +885,17 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: aabf10f4691a907428d63cfd775327ba, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  zero: {fileID: 21300000, guid: 27f7c6cf369c6eb46a1e2888ad8d9b48, type: 3}
-  one: {fileID: 21300000, guid: 1790d22d32ecdfb42aad5b6a192c9bb3, type: 3}
-  two: {fileID: 21300000, guid: f45f121362c0bba4dbdbc3ae178739e6, type: 3}
-  three: {fileID: 21300000, guid: 67feb827468aafc4685a8f3abe26d09f, type: 3}
-  four: {fileID: 21300000, guid: 2005960bd05824e47b7bc597d8f9a1f4, type: 3}
-  five: {fileID: 21300000, guid: 0730feaf40547eb4a81cd110f704306b, type: 3}
-  six: {fileID: 21300000, guid: d100018d414b23446aac27f06b5d50da, type: 3}
-  seven: {fileID: 21300000, guid: 08e5d04b9cfa5da48a8139a7545583e4, type: 3}
-  eight: {fileID: 21300000, guid: 22b9e194dfd59d645bc9e600c3328de5, type: 3}
-  nine: {fileID: 21300000, guid: 10b529d8ab519474aa1bdada77a28542, type: 3}
-  SpriteRenderer: {fileID: 1279982731}
-  currentNumber: 0
+  numberSprites:
+  - {fileID: 21300000, guid: 27f7c6cf369c6eb46a1e2888ad8d9b48, type: 3}
+  - {fileID: 21300000, guid: 1790d22d32ecdfb42aad5b6a192c9bb3, type: 3}
+  - {fileID: 21300000, guid: f45f121362c0bba4dbdbc3ae178739e6, type: 3}
+  - {fileID: 21300000, guid: 67feb827468aafc4685a8f3abe26d09f, type: 3}
+  - {fileID: 21300000, guid: 2005960bd05824e47b7bc597d8f9a1f4, type: 3}
+  - {fileID: 21300000, guid: 0730feaf40547eb4a81cd110f704306b, type: 3}
+  - {fileID: 21300000, guid: d100018d414b23446aac27f06b5d50da, type: 3}
+  - {fileID: 21300000, guid: 08e5d04b9cfa5da48a8139a7545583e4, type: 3}
+  - {fileID: 21300000, guid: 22b9e194dfd59d645bc9e600c3328de5, type: 3}
+  - {fileID: 21300000, guid: 10b529d8ab519474aa1bdada77a28542, type: 3}
   Position: 2
 --- !u!61 &1279982730
 BoxCollider2D:
@@ -1026,18 +1021,17 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: aabf10f4691a907428d63cfd775327ba, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  zero: {fileID: 21300000, guid: 27f7c6cf369c6eb46a1e2888ad8d9b48, type: 3}
-  one: {fileID: 21300000, guid: 1790d22d32ecdfb42aad5b6a192c9bb3, type: 3}
-  two: {fileID: 21300000, guid: f45f121362c0bba4dbdbc3ae178739e6, type: 3}
-  three: {fileID: 21300000, guid: 67feb827468aafc4685a8f3abe26d09f, type: 3}
-  four: {fileID: 21300000, guid: 2005960bd05824e47b7bc597d8f9a1f4, type: 3}
-  five: {fileID: 21300000, guid: 0730feaf40547eb4a81cd110f704306b, type: 3}
-  six: {fileID: 21300000, guid: d100018d414b23446aac27f06b5d50da, type: 3}
-  seven: {fileID: 21300000, guid: 08e5d04b9cfa5da48a8139a7545583e4, type: 3}
-  eight: {fileID: 21300000, guid: 22b9e194dfd59d645bc9e600c3328de5, type: 3}
-  nine: {fileID: 21300000, guid: 10b529d8ab519474aa1bdada77a28542, type: 3}
-  SpriteRenderer: {fileID: 1296184472}
-  currentNumber: 0
+  numberSprites:
+  - {fileID: 21300000, guid: 27f7c6cf369c6eb46a1e2888ad8d9b48, type: 3}
+  - {fileID: 21300000, guid: 1790d22d32ecdfb42aad5b6a192c9bb3, type: 3}
+  - {fileID: 21300000, guid: f45f121362c0bba4dbdbc3ae178739e6, type: 3}
+  - {fileID: 21300000, guid: 67feb827468aafc4685a8f3abe26d09f, type: 3}
+  - {fileID: 21300000, guid: 2005960bd05824e47b7bc597d8f9a1f4, type: 3}
+  - {fileID: 21300000, guid: 0730feaf40547eb4a81cd110f704306b, type: 3}
+  - {fileID: 21300000, guid: d100018d414b23446aac27f06b5d50da, type: 3}
+  - {fileID: 21300000, guid: 08e5d04b9cfa5da48a8139a7545583e4, type: 3}
+  - {fileID: 21300000, guid: 22b9e194dfd59d645bc9e600c3328de5, type: 3}
+  - {fileID: 21300000, guid: 10b529d8ab519474aa1bdada77a28542, type: 3}
   Position: 5
 --- !u!61 &1296184471
 BoxCollider2D:
@@ -1380,18 +1374,17 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: aabf10f4691a907428d63cfd775327ba, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  zero: {fileID: 21300000, guid: 27f7c6cf369c6eb46a1e2888ad8d9b48, type: 3}
-  one: {fileID: 21300000, guid: 1790d22d32ecdfb42aad5b6a192c9bb3, type: 3}
-  two: {fileID: 21300000, guid: f45f121362c0bba4dbdbc3ae178739e6, type: 3}
-  three: {fileID: 21300000, guid: 67feb827468aafc4685a8f3abe26d09f, type: 3}
-  four: {fileID: 21300000, guid: 2005960bd05824e47b7bc597d8f9a1f4, type: 3}
-  five: {fileID: 21300000, guid: 0730feaf40547eb4a81cd110f704306b, type: 3}
-  six: {fileID: 21300000, guid: d100018d414b23446aac27f06b5d50da, type: 3}
-  seven: {fileID: 21300000, guid: 08e5d04b9cfa5da48a8139a7545583e4, type: 3}
-  eight: {fileID: 21300000, guid: 22b9e194dfd59d645bc9e600c3328de5, type: 3}
-  nine: {fileID: 21300000, guid: 10b529d8ab519474aa1bdada77a28542, type: 3}
-  SpriteRenderer: {fileID: 1624430728}
-  currentNumber: 0
+  numberSprites:
+  - {fileID: 21300000, guid: 27f7c6cf369c6eb46a1e2888ad8d9b48, type: 3}
+  - {fileID: 21300000, guid: 1790d22d32ecdfb42aad5b6a192c9bb3, type: 3}
+  - {fileID: 21300000, guid: f45f121362c0bba4dbdbc3ae178739e6, type: 3}
+  - {fileID: 21300000, guid: 67feb827468aafc4685a8f3abe26d09f, type: 3}
+  - {fileID: 21300000, guid: 2005960bd05824e47b7bc597d8f9a1f4, type: 3}
+  - {fileID: 21300000, guid: 0730feaf40547eb4a81cd110f704306b, type: 3}
+  - {fileID: 21300000, guid: d100018d414b23446aac27f06b5d50da, type: 3}
+  - {fileID: 21300000, guid: 08e5d04b9cfa5da48a8139a7545583e4, type: 3}
+  - {fileID: 21300000, guid: 22b9e194dfd59d645bc9e600c3328de5, type: 3}
+  - {fileID: 21300000, guid: 10b529d8ab519474aa1bdada77a28542, type: 3}
   Position: 7
 --- !u!61 &1624430727
 BoxCollider2D:
@@ -1578,18 +1571,17 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: aabf10f4691a907428d63cfd775327ba, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  zero: {fileID: 21300000, guid: 27f7c6cf369c6eb46a1e2888ad8d9b48, type: 3}
-  one: {fileID: 21300000, guid: 1790d22d32ecdfb42aad5b6a192c9bb3, type: 3}
-  two: {fileID: 21300000, guid: f45f121362c0bba4dbdbc3ae178739e6, type: 3}
-  three: {fileID: 21300000, guid: 67feb827468aafc4685a8f3abe26d09f, type: 3}
-  four: {fileID: 21300000, guid: 2005960bd05824e47b7bc597d8f9a1f4, type: 3}
-  five: {fileID: 21300000, guid: 0730feaf40547eb4a81cd110f704306b, type: 3}
-  six: {fileID: 21300000, guid: d100018d414b23446aac27f06b5d50da, type: 3}
-  seven: {fileID: 21300000, guid: 08e5d04b9cfa5da48a8139a7545583e4, type: 3}
-  eight: {fileID: 21300000, guid: 22b9e194dfd59d645bc9e600c3328de5, type: 3}
-  nine: {fileID: 21300000, guid: 10b529d8ab519474aa1bdada77a28542, type: 3}
-  SpriteRenderer: {fileID: 2108665766}
-  currentNumber: 0
+  numberSprites:
+  - {fileID: 21300000, guid: 27f7c6cf369c6eb46a1e2888ad8d9b48, type: 3}
+  - {fileID: 21300000, guid: 1790d22d32ecdfb42aad5b6a192c9bb3, type: 3}
+  - {fileID: 21300000, guid: f45f121362c0bba4dbdbc3ae178739e6, type: 3}
+  - {fileID: 21300000, guid: 67feb827468aafc4685a8f3abe26d09f, type: 3}
+  - {fileID: 21300000, guid: 2005960bd05824e47b7bc597d8f9a1f4, type: 3}
+  - {fileID: 21300000, guid: 0730feaf40547eb4a81cd110f704306b, type: 3}
+  - {fileID: 21300000, guid: d100018d414b23446aac27f06b5d50da, type: 3}
+  - {fileID: 21300000, guid: 08e5d04b9cfa5da48a8139a7545583e4, type: 3}
+  - {fileID: 21300000, guid: 22b9e194dfd59d645bc9e600c3328de5, type: 3}
+  - {fileID: 21300000, guid: 10b529d8ab519474aa1bdada77a28542, type: 3}
   Position: 3
 --- !u!61 &2108665765
 BoxCollider2D:
