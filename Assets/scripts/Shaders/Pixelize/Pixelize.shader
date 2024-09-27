@@ -21,7 +21,6 @@ Shader "Custom/Pixelize"
 
             #include "Packages/com.unity.render-pipelines.universal/ShaderLibrary/Core.hlsl"
 
-            // 声明纹理和采样器
             TEXTURE2D(_MainTex);
             SAMPLER(sampler_MainTex);
 
@@ -43,7 +42,7 @@ Shader "Custom/Pixelize"
             Varyings Vert(Attributes IN)
             {
                 Varyings OUT;
-                // 将对象空间位置转换为齐次剪裁空间
+
                 OUT.positionHCS = TransformObjectToHClip(IN.positionOS);
                 OUT.uv = IN.uv;
                 return OUT;
@@ -61,7 +60,6 @@ Shader "Custom/Pixelize"
                 // 使用像素化的 UV 坐标采样纹理
                 float4 col = SAMPLE_TEXTURE2D(_MainTex, sampler_MainTex, pixelUV);
 
-                // 应用淡化效果
                 col = lerp(col, float4(0, 0, 0, 0), _PixelSize * _FadeScale);
                 return col;
             }

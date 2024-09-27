@@ -57,7 +57,7 @@ public class PixelizeRenderFeature : ScriptableRendererFeature
 
     public Material pixelizeMaterial;
 
-    [Range(0.001f, 0.15f)]
+    [Range(0.0001f, 0.15f)]
     public float maxPixelSize = 0.1f;
 
     public float fadeScale = 1.0f;

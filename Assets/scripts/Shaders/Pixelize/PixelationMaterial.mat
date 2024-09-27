@@ -39,8 +39,8 @@ Material:
     m_Ints: []
     m_Floats:
     - _EnableExternalAlpha: 0
-    - _FadeScale: 1
-    - _PixelSize: 0.15
+    - _FadeScale: 7
+    - _PixelSize: 0.0001
     m_Colors:
     - _Color: {r: 1, g: 1, b: 1, a: 1}
     - _Flip: {r: 1, g: 1, b: 1, a: 1}
