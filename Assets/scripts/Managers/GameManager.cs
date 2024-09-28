@@ -5,8 +5,6 @@ using UnityEngine;
 public class GameManager : MonoBehaviour, ISaveable
 {
     private Dictionary<string,bool> miniGameStateDict = new Dictionary<string,bool>();
-    private bool isgamestart;
-
     private void OnEnable()
     {
         EventHandler.AfterSceneLoadedEvent += OnAfterSceneLoadedEvent;
@@ -52,11 +50,12 @@ public class GameManager : MonoBehaviour, ISaveable
     GameSaveData ISaveable.GenerateSaveData()
     {
         GameSaveData saveData = new GameSaveData();
+        saveData.miniGameStateDict = miniGameStateDict;
         return saveData;
     }
 
     void ISaveable.RestoreGameData(GameSaveData SaveData)
     {
-        
+        miniGameStateDict = SaveData.miniGameStateDict;
     }
 }

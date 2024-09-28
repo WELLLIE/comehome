@@ -93,6 +93,7 @@ public class CuesorManager : MonoBehaviour
                 Item?.ClickItem();
                 break;
             case "Interactive":
+                    Debug.Log("1");
                 var interactive = ClickObject.GetComponent<interactive>();
                 if (holdItem)
                     interactive?.CheckItem(currentItem);

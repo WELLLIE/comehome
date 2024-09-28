@@ -5,7 +5,6 @@ using UnityEngine;
 public class UImanager : MonoBehaviour
 {
     public GameObject Button;
-
     private void OnEnable()
     {
         EventHandler.StartNewGameEvent += OnstarNewGameEvent;

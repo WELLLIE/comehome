@@ -1,14 +1,20 @@
 using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
+using static UnityEditor.Profiling.RawFrameDataView;
 
-public class InventoryManager : Singleton<InventoryManager>
+public class InventoryManager : Singleton<InventoryManager>, ISaveable
 {
+    private int startItem;
     public ItemDataList_SO itemData;
-    
     [SerializeField] List<ItemName> itemList = new List<ItemName>();
 
-    public int startItem;
+    private void Start()
+    {
+        ISaveable saveable = this;
+        saveable.SaveableRegister();
+        OnAfterSceneLoadedEvent();
+    }
 
     private void OnEnable()
     {
@@ -22,7 +28,6 @@ public class InventoryManager : Singleton<InventoryManager>
         EventHandler.ItemUseEvent -= OnItemUseEvent;
         EventHandler.AfterSceneLoadedEvent -= OnAfterSceneLoadedEvent;
     }
-
     private void OnAfterSceneLoadedEvent()
     {
         if(itemList.Count == 0)
@@ -32,7 +37,7 @@ public class InventoryManager : Singleton<InventoryManager>
         else
         {
 
-            for (int i = 0; i < 4; i++)//把0改为了startItem ,把itemList.Count改为了startItem+4
+            for (int i = 0; i < 5; i++)//把0改为了startItem ,把itemList.Count改为了startItem+4
             {   
                 if(itemList.Count > startItem + i)
                 EventHandler.CallUpdateUIEvent(itemData.GetItemDetails(itemList[startItem + i]),i);
@@ -50,10 +55,10 @@ public class InventoryManager : Singleton<InventoryManager>
             itemList.RemoveAt(index);
 
             // 重新计算 startItem 的值
-            startItem = Mathf.Max(itemList.Count - 4, 0);//背包系统 要注意startitem和UI
+            startItem = Mathf.Max(itemList.Count - 5, 0);//背包系统 要注意startitem和UI
 
             // 更新 UI
-            for (int i = 0; i < 4; i++)
+            for (int i = 0; i < 5; i++)
             {
                 if (startItem + i < itemList.Count)
                 {
@@ -73,21 +78,20 @@ public class InventoryManager : Singleton<InventoryManager>
         if (!itemList.Contains(itemName))
         {
             itemList.Add(itemName);
-            if(itemList.Count - startItem -1 < 4 && itemList.Count - startItem - 1 != -1)//
+            if(itemList.Count - startItem -1 < 5 && itemList.Count - startItem - 1 != -1)//
             {
                 EventHandler.CallUpdateUIEvent(itemData.GetItemDetails(itemName), itemList.Count - startItem -1);//把它弄进来了
             }else
             {
-                startItem = itemList.Count - 4;
-                for (int i = 0;i < 4; i++)
+                startItem = itemList.Count - 5;
+                for (int i = 0;i < 5; i++)
                 {
-                    EventHandler.CallUpdateUIEvent(itemData.GetItemDetails(itemList[itemList.Count -4 + i]), i);
+                    EventHandler.CallUpdateUIEvent(itemData.GetItemDetails(itemList[itemList.Count -5 + i]), i);
                 }
                 
             }
         }
     }
-
     public void SwitchItem(int amount)//
     {
         startItem += amount;
@@ -97,18 +101,17 @@ public class InventoryManager : Singleton<InventoryManager>
             return;
         }
 
-        if(itemList.Count - startItem < 4) 
+        if(itemList.Count - startItem < 5) 
         {
             startItem -= amount;
         }
 
-        for (int i = 0; i < 4; i++)// 把0改为了startItem，把itemList.Count改为了starItem+3
+        for (int i = 0; i < 5; i++)// 把0改为了startItem，把itemList.Count改为了starItem+3
         {
             if (itemList.Count > startItem + i)
             EventHandler.CallUpdateUIEvent(itemData.GetItemDetails(itemList[startItem + i]), i);
         }
     }
-
     private int GetItemIndex(ItemName itemName)
     {
         for(int i = 0;i < itemList.Count;i++)
@@ -120,9 +123,23 @@ public class InventoryManager : Singleton<InventoryManager>
         }
         return - 1;
     }
-
     public int GetListCount()
     {
         return itemList.Count;
+    }
+
+
+    public GameSaveData GenerateSaveData()
+    {
+        GameSaveData saveData = new GameSaveData();
+        saveData.startItem = startItem;
+        saveData.itemList = itemList;
+        return saveData;
+    }
+
+    public void RestoreGameData(GameSaveData SaveData)
+    {
+        startItem = SaveData.startItem;
+        itemList = SaveData.itemList;
     }
 }

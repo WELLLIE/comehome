@@ -6,7 +6,7 @@ public class Item : MonoBehaviour
 {
     public ItemName itemName;
 
-    public void ClickItem()
+    public virtual void ClickItem()
     {
         InventoryManager.Instance.AddItemName(itemName);
         this.gameObject.SetActive(false);

@@ -114,10 +114,10 @@ public class EventHandler
         PassEvent?.Invoke(eventName);
     }
 
-    public static event Action<int> MiniGameCheck;
-    public static void CallMiniGameCheck(int number)
+    public static event Action<int,dart> MiniGameCheck;
+    public static void CallMiniGameCheck(int number,dart dart)
     {
-        MiniGameCheck?.Invoke(number);
+        MiniGameCheck?.Invoke(number,dart);
     }
 
     public static event Action<int> MusicChange; //用于更改音乐

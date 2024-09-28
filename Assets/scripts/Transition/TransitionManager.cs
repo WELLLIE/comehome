@@ -4,7 +4,7 @@ using Unity.VisualScripting;
 using UnityEngine;
 using UnityEngine.SceneManagement;
 
-public class TransitionManager : Singleton<TransitionManager> 
+public class TransitionManager : Singleton<TransitionManager>, ISaveable
 {
     public SceneName StartScene;
 
@@ -16,6 +16,8 @@ public class TransitionManager : Singleton<TransitionManager>
 
     private void Start()
     {
+        ISaveable saveable = this;
+        saveable.SaveableRegister();
         StartCoroutine(TransitionToScene(SceneName.Empty, StartScene));
     }
 
@@ -63,5 +65,18 @@ public class TransitionManager : Singleton<TransitionManager>
 
         isFade = false;
 
+    }
+
+
+    public GameSaveData GenerateSaveData()
+    {
+        GameSaveData saveData = new GameSaveData();
+        saveData.StartScene = StartScene;
+        return saveData;
+    }
+
+    public void RestoreGameData(GameSaveData SaveData)
+    {
+        StartScene = SaveData.StartScene;
     }
 }

@@ -9,13 +9,13 @@ public class Character控制室前 : interactive
 
     public SpriteRenderer spriteRenderer;
 
-    public BoxCollider2D collider;
+    public BoxCollider2D mycollider;
 
     public Sprite sprite;
     private void Awake()
     {
         spriteRenderer = GetComponent<SpriteRenderer>();
-        collider = GetComponent<BoxCollider2D>();
+        mycollider = GetComponent<BoxCollider2D>();
     }
 
     private void OnEnable()
@@ -38,7 +38,7 @@ public class Character控制室前 : interactive
         {
             spriteRenderer.sprite = sprite;
             transform.GetChild(0).gameObject.SetActive(true);
-            collider.enabled = false;
+            mycollider.enabled = false;
         }
     }
     public override void CheckItem(ItemName itemName)
@@ -58,7 +58,7 @@ public class Character控制室前 : interactive
     {
         spriteRenderer.sprite = sprite;
         transform.GetChild(0).gameObject.SetActive(true);
-        collider.enabled = false;
+        mycollider.enabled = false;
     }
     public override void EmptyClicked()
     {

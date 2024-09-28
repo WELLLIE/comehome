@@ -11,7 +11,7 @@ EditorBuildSettings:
   - enabled: 1
     path: "Assets/Scenes/\u754C\u9762.unity"
     guid: 1e5d43c7c3fd53c47a016dae848e9c42
-  - enabled: 1
+  - enabled: 0
     path: "Assets/Scenes/\u4ECB\u7ECD\u9875\u9762.unity"
     guid: 597a64bfb8b62be4e9d9d7922e9750e4
   - enabled: 1
@@ -41,6 +41,9 @@ EditorBuildSettings:
   - enabled: 1
     path: "Assets/Scenes/\u63A5\u5F85\u5927\u5385.unity"
     guid: 1f905a8de3afe9241b627ee50a304241
+  - enabled: 1
+    path: "Assets/Scenes/\u5927\u5385\u5730\u56FE.unity"
+    guid: 0d3c264d6d26a6043b8ef2b8692dfe6c
   - enabled: 1
     path: "Assets/Scenes/\u7532\u677F.unity"
     guid: f761f221c9cdfe146a1964cd6154a4b3
@@ -100,7 +103,7 @@ EditorBuildSettings:
     guid: 27ee12c36e30bd04f96332a997ce03b2
   - enabled: 0
     path: 
-    guid: 409d134744d9f96498b5037fb4b48071
+    guid: 00000000000000000000000000000000
   - enabled: 1
     path: "Assets/Scenes/\u673A\u5668\u653E\u5927.unity"
     guid: 3268a3c81549ab8458370ebbedfe805d

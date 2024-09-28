@@ -48,29 +48,29 @@ public class SaveLoadManager : Singleton<SaveLoadManager>
          saveDataDict.Clear();
         foreach(var saceable in saveableList)
         {
-            saveDataDict.Add(saceable.GetType().Name, saceable.GenerateSaveData());
+            saveDataDict.Add(saceable.GetType().Name, saceable.GenerateSaveData());//用于将游戏数据和名字成对写入字典中
         }
         var resultPath = jsonFolder + "data.sav";
 
-        var jsonDate = JsonConvert.SerializeObject(saveDataDict, Formatting.Indented);
+        var jsonDate = JsonConvert.SerializeObject(saveDataDict, Formatting.Indented);//序列化数据
 
         if(!File.Exists(resultPath))
         {
             Directory.CreateDirectory(jsonFolder);
         }
 
-        File.WriteAllText(resultPath, jsonDate);
+        File.WriteAllText(resultPath, jsonDate);//进行存储
     }
 
     public void Load()
     {
         var resultPath = jsonFolder + "data.sav";
         if (!File.Exists(resultPath)) return;
-        var stringData = File.ReadAllText(resultPath);
-        var jsonData = JsonConvert.DeserializeObject<Dictionary<string,GameSaveData>>(stringData);
+        var stringData = File.ReadAllText(resultPath);//直接读取位置中的数据
+        var jsonData = JsonConvert.DeserializeObject<Dictionary<string,GameSaveData>>(stringData);//反序列化
         foreach (var saveable in saveableList)
         {
-            saveable.RestoreGameData(jsonData[saveable.GetType().Name]);
+            saveable.RestoreGameData(jsonData[saveable.GetType().Name]);//再
         }
     }
 }

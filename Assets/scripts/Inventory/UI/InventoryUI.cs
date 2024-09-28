@@ -7,12 +7,8 @@ using UnityEngine.UI;
 
 public class InventoryUI : MonoBehaviour
 {
-//    public Button leftButton, rightButton;
     
     public SlotUI[] slotUI;
-
-//    public int currentIndex;
-
     private void OnEnable()
     {
          EventHandler.UpdateUIEvent += OnUpdateUIEvent;
@@ -30,13 +26,9 @@ public class InventoryUI : MonoBehaviour
     {
             if (index != -1)
             slotUI[index].OnChangeItem();
-
             if (itemDetails == null)//找到了
             {   if(index != -1)
                 slotUI[index].SetEmpty();//
-            // currentIndex = -1;
-            // leftButton.interactable = false;
-            // rightButton.interactable = false;
         }
             else
             {
@@ -44,70 +36,16 @@ public class InventoryUI : MonoBehaviour
             // currentIndex = index;
             if (index != -1)
             slotUI[index].SetItem(itemDetails);//
-
-                /*            
-                            if (index > 0)
-                            {
-                                leftButton.interactable = true;//
-                            }
-                            if (index == -1)
-                            {
-                                leftButton.interactable = false;
-                                rightButton.interactable = false;
-                            }
-                */
             }
-       
-
-
     }
-    private void OnItemSelectedEvent(ItemDetails currentItem, bool isSelected)
+    private void OnItemSelectedEvent(ItemDetails cuItem, bool isSelected)
     {
         for(int i = 0; i < slotUI.Length; i++)
         {
-            slotUI[i].Onclick.SetActive(true);
+            if(slotUI[i].currentItem != cuItem)
+            {
+                slotUI[i].OnClickedOther();
+            }
         }
     }
-
-
-    /*左右按钮事件*/
-
-    /*   public void SwitchItem(int amount)
-       {
-           slotUI.OnChangeItem();//
-
-           var index = currentIndex + amount;
-
-           var total = InventoryManager.Instance.GetListCount();
-
-           if (index <= 0)
-           {
-               leftButton.interactable = false;
-               if (total <= 1)
-               {
-                   rightButton.interactable = false;
-               }
-               else
-               {
-                   rightButton.interactable = true;
-               }
-
-           }
-           else if (index >= total - 1)
-           {
-               leftButton.interactable = true;
-               rightButton.interactable = false;
-           }
-           else
-           {
-               leftButton.interactable = true;
-               rightButton.interactable = true;
-           }
-
-           EventHandler.CallChangeItemEvent(index);
-       }
-    */
-
-
-
 }

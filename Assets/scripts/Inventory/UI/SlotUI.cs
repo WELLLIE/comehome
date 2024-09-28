@@ -16,8 +16,10 @@ public class SlotUI : MonoBehaviour, IPointerClickHandler//, IPointerEnterHandle
 
     public ItemDetails phone;//
 
-    public GameObject Onclick;
-    public GameObject Onclick2;
+    public Image packImage;
+    public Sprite spritecommon;
+    public Sprite spritelight;
+
 
     private bool isTalking;//
 
@@ -37,7 +39,14 @@ public class SlotUI : MonoBehaviour, IPointerClickHandler//, IPointerEnterHandle
         //注册
         EventHandler.TalkingEvent += OnCallTalkingEvent;
         EventHandler.GameStateChangeEvent += OnGameStateChangeEvent;
+        EventHandler.ItemUseEvent += OnItemUseEvent;
     }
+
+    private void OnItemUseEvent(ItemName name)
+    {
+        packImage.sprite = spritecommon;
+    }
+
     private void OnDisable()
     {
         EventHandler.TalkingEvent -= OnCallTalkingEvent;
@@ -73,11 +82,9 @@ public class SlotUI : MonoBehaviour, IPointerClickHandler//, IPointerEnterHandle
         if (isSelected)
         {
             isSelected = false;
-            Onclick.SetActive(true);//
             EventHandler.CallItemSelectedEvent(currentItem, isSelected);
         }
-    }
-    
+    } 
     public void OnPointerClick(PointerEventData eventData)
     {
         if (eventData.button == PointerEventData.InputButton.Left)
@@ -89,7 +96,6 @@ public class SlotUI : MonoBehaviour, IPointerClickHandler//, IPointerEnterHandle
             OnRightClick();
         } 
     }
-
     private void OnRightClick()
     {
         if (!isTalking && GamePlay)
@@ -98,21 +104,32 @@ public class SlotUI : MonoBehaviour, IPointerClickHandler//, IPointerEnterHandle
             EventHandler.CallIntroduction(Introduction.yes);//用来防止打开介绍时侯游戏对象被点击
         }
     }
-
     private void OnLeftClick()
     {
         if (!isTalking && GamePlay)
         {
             isSelected = !isSelected;
             EventHandler.CallItemSelectedEvent(currentItem, isSelected);
-            Onclick.SetActive(!isSelected);//
-            Onclick2.SetActive(isSelected);
-        }
-        
+            UpdatePack();
+            
+        }    
     }
 
-    /*ublic void OnPointerExit(PointerEventData eventData)
+    public void OnClickedOther()
     {
-        //tooltip.gameObject.SetActive(false);
-    }*/
+        isSelected = false;
+        UpdatePack();
+    }
+
+    public void UpdatePack()
+    {
+        if (isSelected)
+        {
+            packImage.sprite = spritelight;
+        }
+        else
+        {
+            packImage.sprite = spritecommon;
+        }
+    }
 }

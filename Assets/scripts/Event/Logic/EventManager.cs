@@ -2,10 +2,16 @@ using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
 
-public class EventManager : MonoBehaviour
+public class EventManager : MonoBehaviour, ISaveable
 {
     private Dictionary<EventName, bool> EventStateDict = new Dictionary<EventName, bool>();
     private EventName nowEvent;
+
+    private void Start()
+    {
+        ISaveable saveable = this;
+        saveable.SaveableRegister();
+    }
 
     private void OnEnable()
     {
@@ -35,4 +41,17 @@ public class EventManager : MonoBehaviour
         nowEvent = eventName;
         EventStateDict[eventName] = true;
     }
+    public GameSaveData GenerateSaveData()
+    {
+        GameSaveData saveData = new GameSaveData();
+        saveData.EventStateDict = EventStateDict;
+        saveData.nowEvent = nowEvent;
+        return saveData;
+    }
+    public void RestoreGameData(GameSaveData SaveData)
+    {
+        EventStateDict = SaveData.EventStateDict;
+        nowEvent = SaveData.nowEvent;
+    }
+
 }

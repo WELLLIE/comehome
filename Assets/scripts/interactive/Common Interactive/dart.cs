@@ -9,7 +9,7 @@ public class dart : interactive
     public ItemName requireItem1;
     public ItemName requireItem2;
 
-    private BoxCollider2D coll;
+    private Collider2D coll;
     public int number;
 
     public Sprite openSprite;
@@ -17,7 +17,7 @@ public class dart : interactive
     private void Awake()
     {
         spriteRenderer = GetComponent<SpriteRenderer>();
-        coll = GetComponent<BoxCollider2D>();
+        coll = GetComponent<Collider2D>();
     }
 
     private void OnEnable()
@@ -49,7 +49,7 @@ public class dart : interactive
             OnClickedAction();
             isDone = true;
             EventHandler.CallItemUseEvent(itemName);
-            EventHandler.CallMiniGameCheck(number);
+            EventHandler.CallMiniGameCheck(number,this);
         }
 
         if (itemName == requireItem1)
@@ -57,7 +57,7 @@ public class dart : interactive
             OnClickedAction();
             isDone = true;
             EventHandler.CallItemUseEvent(itemName);
-            EventHandler.CallMiniGameCheck(number);
+            EventHandler.CallMiniGameCheck(number,this);
         }
 
         if (itemName == requireItem2)
@@ -65,7 +65,7 @@ public class dart : interactive
             OnClickedAction();
             isDone = true;
             EventHandler.CallItemUseEvent(itemName);
-            EventHandler.CallMiniGameCheck(number);
+            EventHandler.CallMiniGameCheck(number,this);
         }
     }
     protected override void OnClickedAction()
