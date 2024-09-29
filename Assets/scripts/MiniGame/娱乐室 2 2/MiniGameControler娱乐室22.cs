@@ -37,8 +37,8 @@ public class MiniGameControler娱乐室22 : MonoBehaviour
             if (MyPassWord[i] != PassWord[i])
                 return;
         }
-        string gamename = gameName.ToString();
-        EventHandler.CallGamePassEvent(gamename);
+        //string gamename = gameName.ToString();
+        EventHandler.CallGamePassEvent(gameName);
         OnFinish?.Invoke();
     }
 }

@@ -1,7 +1,7 @@
-using System.Collections;
+//using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
-using static UnityEditor.Profiling.RawFrameDataView;
+//using static UnityEditor.Profiling.RawFrameDataView;
 
 public class InventoryManager : Singleton<InventoryManager>, ISaveable
 {
@@ -132,14 +132,14 @@ public class InventoryManager : Singleton<InventoryManager>, ISaveable
     public GameSaveData GenerateSaveData()
     {
         GameSaveData saveData = new GameSaveData();
-        saveData.startItem = startItem;
-        saveData.itemList = itemList;
+        saveData.startItem = this.startItem;
+        saveData.itemList = this.itemList;
         return saveData;
     }
 
     public void RestoreGameData(GameSaveData SaveData)
     {
-        startItem = SaveData.startItem;
-        itemList = SaveData.itemList;
+        this.startItem = SaveData.startItem;
+        this.itemList = SaveData.itemList;
     }
 }

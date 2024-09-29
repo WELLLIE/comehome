@@ -121,8 +121,8 @@ public class ObjectManager : MonoBehaviour,ISaveable
 
     public void RestoreGameData(GameSaveData SaveData)
     {
-        itemAvailableDict = SaveData.itemAvailableDict;
-        interactiveStateDict = SaveData.interactiveStateDict;
-        MultipleInteractionsDict = SaveData.MultipleInteractionsDict;
+        this.itemAvailableDict = SaveData.itemAvailableDict;
+        this.interactiveStateDict = SaveData.interactiveStateDict;
+        this.MultipleInteractionsDict = SaveData.MultipleInteractionsDict;
     }
 }
