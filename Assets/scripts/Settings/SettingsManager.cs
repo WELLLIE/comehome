@@ -23,7 +23,7 @@ public class SettingsManager : MonoBehaviour
         EventHandler.CallGameStateChangeEvent(GameState.Pause);
     }
 
-    void CloseSettingsPanel()
+    public void CloseSettingsPanel()
     {
         settingsPanel.SetActive(false); // “˛≤ÿ…Ë÷√√Ê∞Â
         EventHandler.CallGameStateChangeEvent(GameState.GamePlay);

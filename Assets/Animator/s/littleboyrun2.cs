@@ -14,9 +14,6 @@ public class littleboyrun2 : MonoBehaviour
     private void Start()
     {
         spriteRenderer = GetComponent<SpriteRenderer>();
-
-    //    myanimator  = GetComponent<Animator>();
-
         twe = transform.DOMove(myposition, time).SetEase(Ease.Linear);
     }
 }

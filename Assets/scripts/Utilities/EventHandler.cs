@@ -1,5 +1,6 @@
 using System;
 using System.Diagnostics.Tracing;
+using UnityEditor.PackageManager;
 using UnityEngine;
 
 public class EventHandler
@@ -156,4 +157,9 @@ public class EventHandler
         hookanimator?.Invoke(myposition);
     }
 
+    public static event Action contuine;
+    public static void Callcontuine()
+    {
+        contuine?.Invoke();
+    }
 }

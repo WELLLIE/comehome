@@ -12,8 +12,8 @@ EditorBuildSettings:
     path: "Assets/Scenes/\u754C\u9762.unity"
     guid: 1e5d43c7c3fd53c47a016dae848e9c42
   - enabled: 0
-    path: "Assets/Scenes/\u4ECB\u7ECD\u9875\u9762.unity"
-    guid: 597a64bfb8b62be4e9d9d7922e9750e4
+    path: 
+    guid: 00000000000000000000000000000000
   - enabled: 1
     path: Assets/Scenes/MiniGame/MiniGameH310.unity
     guid: d2bc74112b5f0d84da74cedce19b916c
@@ -165,6 +165,9 @@ EditorBuildSettings:
     path: "Assets/Scenes/\u5A31\u4E50\u5BA4\u5185\u95E8.unity"
     guid: c6e403397f054f44f99e0ae2a5308791
   - enabled: 1
-    path: "Assets/Scenes/\u53A8\u623F\u5916\u95E8.unity"
-    guid: 550939d16937eff4ca214764efc1d03a
+    path: "Assets/Scenes/\u5F00\u59CB\u52A8\u753B.unity"
+    guid: 776605eee7cf69442a48b3540a856668
+  - enabled: 0
+    path: 
+    guid: 00000000000000000000000000000000
   m_configObjects: {}

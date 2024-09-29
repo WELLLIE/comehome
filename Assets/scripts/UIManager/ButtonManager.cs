@@ -11,7 +11,7 @@ public class ButtonManager : MonoBehaviour
 
     public void ContuineGame()
     {
-
+        EventHandler.Callcontuine();
     }
 
     public void ExitGame()
@@ -24,4 +24,5 @@ public class ButtonManager : MonoBehaviour
             Application.Quit();
 #endif
     }
+
 }
