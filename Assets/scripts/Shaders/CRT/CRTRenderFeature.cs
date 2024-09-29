@@ -1,4 +1,4 @@
-﻿using UnityEngine;
+using UnityEngine;
 using UnityEngine.Rendering;
 using UnityEngine.Rendering.Universal;
 
@@ -33,10 +33,10 @@ public class CRTRenderFeature : ScriptableRendererFeature
 
             cmd.GetTemporaryRT(temporaryColorTexture.id, opaqueDesc, FilterMode.Bilinear);
 
-            // Blit 原始图像到临时纹理
+            // Blit ԭʼͼ����ʱ����
             Blit(cmd, source, temporaryColorTexture.Identifier());
 
-            // 使用 CRT Shader 进行后处理
+            // ʹ�� CRT Shader ���к���
             Blit(cmd, temporaryColorTexture.Identifier(), source, crtMaterial, 0);
 
             context.ExecuteCommandBuffer(cmd);
@@ -52,7 +52,6 @@ public class CRTRenderFeature : ScriptableRendererFeature
         }
     }
 
-    [Header("CRT Settings")]
     public Material crtMaterial;
 
     CRTRenderPass crtRenderPass;
@@ -61,7 +60,7 @@ public class CRTRenderFeature : ScriptableRendererFeature
     {
         if (crtMaterial == null)
         {
-            Debug.LogError("CRT Material 未分配.");
+            Debug.LogError("CRT Material is not assigned.");
             return;
         }
 
@@ -69,18 +68,12 @@ public class CRTRenderFeature : ScriptableRendererFeature
         {
             renderPassEvent = RenderPassEvent.AfterRenderingPostProcessing
         };
-
-        // 注册到 TransitionManager
-        TransitionManager.Instance.RegisterCRTRenderFeature(this);
     }
 
     public override void AddRenderPasses(ScriptableRenderer renderer, ref RenderingData renderingData)
     {
         if (crtMaterial == null)
-        {
-            Debug.LogWarning("CRT Material 未分配.");
             return;
-        }
 
         crtRenderPass.Setup(renderer.cameraColorTarget);
         renderer.EnqueuePass(crtRenderPass);
