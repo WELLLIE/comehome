@@ -1,12 +1,10 @@
 using System.Collections;
-using System.Collections.Generic;
-using Unity.VisualScripting;
 using UnityEngine;
 using UnityEngine.Rendering;
 using UnityEngine.Rendering.Universal;
 using UnityEngine.SceneManagement;
 
-public class TransitionManager : Singleton<TransitionManager>
+public class TransitionManager : Singleton<TransitionManager>, ISaveable
 {
     private SceneName currentScene;
     public SceneName startScene;
@@ -21,27 +19,10 @@ public class TransitionManager : Singleton<TransitionManager>
 
     private void Start()
     {
+        ISaveable saveable = this;
+        saveable.SaveableRegister();
         StartCoroutine(TransitionToScene(SceneName.Empty, startScene));
-        //var rendererData = (UniversalRenderPipelineAsset)GraphicsSettings.currentRenderPipeline;
-        //var renderer = rendererData.scriptableRenderer as UniversalRenderer;
-        //foreach(var featere in renderer.supportedRenderingFeatures)
-        //{
-        //}
-    }
 
-    private void OnEnable()
-    {
-        EventHandler.contuine += OnCallcoutine;
-    }
-
-    private void OnDisable()
-    {
-        EventHandler.contuine -= OnCallcoutine;
-    }
-
-    private void OnCallcoutine()
-    {
-        StartCoroutine(TransitionToScene(startScene, currentScene));
     }
 
     public void cometoMainInterface()
@@ -93,5 +74,18 @@ public class TransitionManager : Singleton<TransitionManager>
 
         isFade = false;
 
+    }
+
+    public GameSaveData GenerateSaveData()
+    {
+        GameSaveData saveData = new GameSaveData();
+        saveData.currentScene = currentScene;
+        return saveData;
+    }
+
+    public void RestoreGameData(GameSaveData SaveData)
+    {
+        currentScene = SaveData.currentScene;
+        Transition(SceneName.ΩÁ√Ê,SaveData.currentScene);
     }
 }

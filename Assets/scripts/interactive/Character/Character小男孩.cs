@@ -55,7 +55,7 @@ public class Character小男孩 : interactive
         //对话内容A使用了正确的道具b
         spriteRenderer.sprite = sprite;
         dialogueControler.ShowDialogueFinish();
-        string gamename = gameName.ToString();
-        EventHandler.CallGamePassEvent(gamename);
+        //string gamename = gameName.ToString();
+        EventHandler.CallGamePassEvent(gameName);
     }
 }

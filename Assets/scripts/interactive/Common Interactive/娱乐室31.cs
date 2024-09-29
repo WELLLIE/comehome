@@ -55,8 +55,8 @@ public class 娱乐室31 : interactive
 
         if (isEnd)
         {
-            string gamename = gameName.ToString();
-            EventHandler.CallGamePassEvent(gamename);
+            //string gamename = gameName.ToString();
+            EventHandler.CallGamePassEvent(gameName);
 
             OnFinish?.Invoke();
         }
