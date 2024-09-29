@@ -57,8 +57,8 @@ public class Character控制室 : interactive
     {
         spriteRenderer.sprite = sprite;
         dialogueControler.ShowDialogueFinish();
-        //string gamename = gameName.ToString();
-        EventHandler.CallGamePassEvent(gameName);
+        string gamename = gameName.ToString();
+        EventHandler.CallGamePassEvent(gamename);
     }
     public override void EmptyClicked()
     {

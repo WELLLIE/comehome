@@ -48,8 +48,8 @@ public class GameControler娱乐室1 : interactive
                 spriteRenderer.sprite = openSprite;
                 transform.GetChild(0).gameObject.SetActive(true);
                 isDone = true;
-                //var name = Game.ToString();
-                EventHandler.CallGamePassEvent(Game);
+                var name = Game.ToString();
+                EventHandler.CallGamePassEvent(name);
                 Teleport.gameObject.SetActive(true);
             }
             else

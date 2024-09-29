@@ -18,9 +18,8 @@ public class TriggerHandler : MonoBehaviour
     // 你想要在触发时执行的方法
     private void ExecuteMethod()
     {
-        //string gamename = gameName.ToString();
-        EventHandler.CallGamePassEvent(gameName);
-        
+        string gamename = gameName.ToString();
+        EventHandler.CallGamePassEvent(gamename);
         SuccessEvent?.Invoke();
     }
 }

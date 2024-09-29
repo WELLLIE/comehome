@@ -3,7 +3,6 @@ using System.Collections.Generic;
 using UnityEngine;
 using Newtonsoft.Json;
 using System.IO;
-using System.Linq.Expressions;
 
 public class SaveLoadManager : Singleton<SaveLoadManager>
 {
@@ -16,33 +15,21 @@ public class SaveLoadManager : Singleton<SaveLoadManager>
     protected override void Awake()//用json的方法把它写成一个文件
     {
         base.Awake();
-        jsonFolder = Application.persistentDataPath + "Save";
+        jsonFolder = Application.persistentDataPath + "/Save/";
 
     }
 
     private void OnEnable()//实现开始游戏时
     {
         EventHandler.StartNewGameEvent += OnStartNewGame;
-        EventHandler.gamecontinue += Oncontinue;
-        EventHandler.gobacktomainMenu += OngobacktomainMenu;
     }
 
     private void OnDisable()
     {
         EventHandler.StartNewGameEvent -= OnStartNewGame;
-        EventHandler.gamecontinue += Oncontinue;
-        EventHandler.gobacktomainMenu += OngobacktomainMenu;
-    }
-    private void Oncontinue()
-    {
-       // Load();
-    }
-    private void OngobacktomainMenu()
-    {
-        //Save();
     }
 
-    private void OnStartNewGame()
+    private void OnStartNewGame(int obj)
     {
         var resultPath = jsonFolder + "data.sav";
         if(File.Exists(resultPath))
@@ -58,24 +45,21 @@ public class SaveLoadManager : Singleton<SaveLoadManager>
 
     public void Save()
     {
-
-        Debug.Log("1");
-        saveDataDict.Clear();
+         saveDataDict.Clear();
         foreach(var saceable in saveableList)
         {
             saveDataDict.Add(saceable.GetType().Name, saceable.GenerateSaveData());//用于将游戏数据和名字成对写入字典中
         }
         var resultPath = jsonFolder + "data.sav";
-        Debug.Log(jsonFolder);
+
         var jsonDate = JsonConvert.SerializeObject(saveDataDict, Formatting.Indented);//序列化数据
 
         if(!File.Exists(resultPath))
         {
             Directory.CreateDirectory(jsonFolder);
         }
-        Debug.Log(resultPath);
-        File.WriteAllText(resultPath, jsonDate);//进行存储
 
+        File.WriteAllText(resultPath, jsonDate);//进行存储
     }
 
     public void Load()

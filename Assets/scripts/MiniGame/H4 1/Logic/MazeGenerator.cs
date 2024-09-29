@@ -36,7 +36,7 @@ public class MazeGenerator : MonoBehaviour
             for (int y = 0; y < height; y++)
             {
                 GameObject prefab = maze[x, y] == 0 ? floorPrefab : wallPrefab;
-                Vector3 position = new Vector3(x * spacing - 2.83f, y * spacing - 1.84f, 0);
+                Vector3 position = new Vector3(x * spacing - 4, y * spacing - 7/2, 0);
                 GameObject clone = Instantiate(prefab, position, Quaternion.identity);
                 clone.transform.parent = transform;
             }
