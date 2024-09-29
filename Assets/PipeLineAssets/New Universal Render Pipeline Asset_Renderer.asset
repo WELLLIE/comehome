@@ -12,7 +12,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 2ade85bba4c9d3e47a0dfdda2888f75a, type: 3}
   m_Name: RenderFeatureure
   m_EditorClassIdentifier: 
-  m_Active: 0
+  m_Active: 1
   crtMaterial: {fileID: 2100000, guid: 4a8d32f99c125654b9dc6cf5e8cf23a1, type: 2}
 --- !u!114 &-4937386533638137456
 MonoBehaviour:

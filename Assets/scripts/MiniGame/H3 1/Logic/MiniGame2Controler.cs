@@ -127,7 +127,7 @@ public class MiniGame2Controler : MonoBehaviour
     {
         InventoryManager.Instance.AddItemName(itemName1);
         InventoryManager.Instance.AddItemName(itemName2);
-        //string gamename = gameName.ToString();
-        EventHandler.CallGamePassEvent(gameName);
+        string gamename = gameName.ToString();
+        EventHandler.CallGamePassEvent(gamename);
     }
 }

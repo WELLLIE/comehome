@@ -38,14 +38,7 @@ public class animatorManager : MonoBehaviour
         protwe.Pause();
         protwe.SetAutoKill(false);
     }
-    void Update()
-    {
-        // 检测用户是否按下 Esc 键
-        if (Input.GetKeyDown(KeyCode.Escape))
-        {
-            CompleteAction();
-        }
-    }
+
     public void BeginAnimator()
     {
         backtwe.PlayForward();

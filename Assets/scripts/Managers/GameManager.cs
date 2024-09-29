@@ -10,7 +10,6 @@ public class GameManager : MonoBehaviour, ISaveable
         EventHandler.AfterSceneLoadedEvent += OnAfterSceneLoadedEvent;
         EventHandler.GamePassEvent += OnGamePassEvent;
         EventHandler.StartNewGameEvent += OnstarNewGameEvent;
-        EventHandler.gamecontinue += Ongamecontinue;
     }
 
     private void OnDisable()
@@ -18,16 +17,11 @@ public class GameManager : MonoBehaviour, ISaveable
         EventHandler.AfterSceneLoadedEvent -= OnAfterSceneLoadedEvent;
         EventHandler.GamePassEvent -= OnGamePassEvent;
         EventHandler.StartNewGameEvent += OnstarNewGameEvent;
-        EventHandler.gamecontinue -= Ongamecontinue;
     }
 
-    private void OnstarNewGameEvent()
+    private void OnstarNewGameEvent(int obj)
     {
-        EventHandler.CallGameStateChangeEvent(GameState.GamePlay);
-    }
-    private void Ongamecontinue()
-    {
-        EventHandler.CallGameStateChangeEvent(GameState.GamePlay);
+        
     }
 
     void Start()
@@ -49,9 +43,9 @@ public class GameManager : MonoBehaviour, ISaveable
             }
         }
     }
-    private void OnGamePassEvent(SceneName gameName)
+    private void OnGamePassEvent(string gameName)
     {
-        miniGameStateDict[gameName.ToString()] = true;
+        miniGameStateDict[gameName] = true;
     }
     GameSaveData ISaveable.GenerateSaveData()
     {

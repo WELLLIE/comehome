@@ -1,6 +1,6 @@
 using System;
 using System.Diagnostics.Tracing;
-//using UnityEditor.PackageManager;
+using UnityEditor.PackageManager;
 using UnityEngine;
 
 public class EventHandler
@@ -57,6 +57,13 @@ public class EventHandler
         ShowDialogueEvent?.Invoke(dialogue);
     }
 
+    public static event Action<GameState> GameStateChangeEvent;
+
+    public static void CallGameStateChangeEvent(GameState gameState)
+    {
+        GameStateChangeEvent?.Invoke(gameState);
+    }
+
     public static Action<ItemDetails, int> GetInventoryUI;//
     public static void CallGetInventotyUI(ItemDetails itemDetails, int Index)
     {
@@ -96,8 +103,8 @@ public class EventHandler
         CheckPassWord?.Invoke(x,number);
     }
 
-    public static event Action<SceneName> GamePassEvent;//游戏系统，用于通知游戏通过了
-    public static void CallGamePassEvent(SceneName gameName)
+    public static event Action<string> GamePassEvent;//游戏系统，用于通知游戏通过了
+    public static void CallGamePassEvent(string gameName)
     {
         GamePassEvent?.Invoke(gameName);
     }
@@ -120,17 +127,19 @@ public class EventHandler
         MusicChange?.Invoke(index);
     }
 
+    public static event Action<int> StartNewGameEvent;
+
+    public static void CallStartNweGameEvent(int obj)//用于宣布游戏开始
+    {
+        StartNewGameEvent?.Invoke(obj);
+    }
+
     public static event Action<ItemDetails>IntroduceItemEvent;
     public static void CallIntroduceItem(ItemDetails itemDetails)//
     {
         IntroduceItemEvent?.Invoke(itemDetails);
     }
-    //游戏状态的事件
-    public static event Action<GameState> GameStateChangeEvent;
-    public static void CallGameStateChangeEvent(GameState gameState)
-    {
-        GameStateChangeEvent?.Invoke(gameState);
-    }
+
     public static event Action<TalkingState> TalkingEvent;
     public static void CallTalkingEvent(TalkingState state)
     {
@@ -148,33 +157,9 @@ public class EventHandler
         hookanimator?.Invoke(myposition);
     }
 
-    public static event Action StartNewGameEvent;
-    public static void CallStartNweGameEvent()//用于宣布游戏开始
-    {
-        StartNewGameEvent?.Invoke();
-    }
-
-    public static event Action gamecontinue;
+    public static event Action contuine;
     public static void Callcontuine()
     {
-        gamecontinue?.Invoke();
+        contuine?.Invoke();
     }
-
-    public static event Action gobacktomainMenu;
-    public static void CallBackTomainMenu()
-    {
-        gobacktomainMenu?.Invoke();
-    }
-
-    //public static event Action save;
-    //public static void Callsave() 
-    //{
-    //    save?.Invoke();
-    //}
-    //public static event Action load;
-    //public static void Callload() 
-    //{
-    //    load?.Invoke();
-    //}
-    
 }
