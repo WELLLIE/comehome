@@ -1,4 +1,4 @@
-using UnityEngine;
+﻿using UnityEngine;
 using UnityEngine.Rendering;
 using UnityEngine.Rendering.Universal;
 
@@ -55,6 +55,7 @@ public class PixelizeRenderFeature : ScriptableRendererFeature
         }
     }
 
+    [Header("Pixelize Settings")]
     public Material pixelizeMaterial;
 
     [Range(0.0001f, 0.15f)]
@@ -70,12 +71,18 @@ public class PixelizeRenderFeature : ScriptableRendererFeature
         {
             renderPassEvent = RenderPassEvent.AfterRenderingTransparents
         };
+
+        // 注册到 TransitionManager
+        TransitionManager.Instance.RegisterPixelizeFeature(this);
     }
 
     public override void AddRenderPasses(ScriptableRenderer renderer, ref RenderingData renderingData)
     {
         if (pixelizeMaterial == null)
+        {
+            Debug.LogWarning("Pixelize Material 未分配.");
             return;
+        }
 
         pixelizePass.pixelSize = maxPixelSize;
         pixelizePass.fadeScale = fadeScale;
