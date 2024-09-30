@@ -1,74 +1,73 @@
-ï»¿using System.Collections;
+using System.Collections;
+using Unity.VisualScripting;
 using UnityEngine;
+using UnityEngine.Rendering;
 using UnityEngine.Rendering.Universal;
 using UnityEngine.SceneManagement;
 
-public class TransitionManager : Singleton<TransitionManager>
+public class TransitionManager : Singleton<TransitionManager>, ISaveable
 {
-    [Header("å¼€å§‹åœºæ™¯é€‰æ‹©")]
+    [Header("¿ªÊ¼³¡¾°Ñ¡Ôñ")]
     public SceneName startScene;
-
-    [Header("Fadeè®¾ç½®")]
+    [Header("FadeÉèÖÃ")]
     public CanvasGroup fadeCanvasGroup;
-    public float fadeDuration = 1.0f;
+    public float fadeDuration = 0.1f;
+    public float PLDuration = 0.2f;
 
-    [Header("Pixelå¤§å°")]
+    [Header("Pixel´óĞ¡")]
     [Range(0.0001f, 0.15f)]
     public float adjustableMaxPixelSize = 0.1f;
 
-    [Header("åƒç´ åŒ–æ•ˆæœ")]
+    [Header("ÏñËØ»¯Ğ§¹û")]
     public bool enablePixelEffect = false;
-
-    [Header("CRTæ•ˆæœ")]
+    [Header("CRTĞ§¹û")]
     public bool enableCRTEffect = false;
-
     private bool isFade;
     private SceneName currentScene;
 
-    // å¼•ç”¨ PixelizeRenderFeature å’Œ CRTRenderFeature
     private PixelizeRenderFeature pixelizeFeature;
     private CRTRenderFeature crtFeature;
 
-    // è·Ÿè¸ªæ•ˆæœå¼€å…³çš„ä¸Šä¸€æ¬¡çŠ¶æ€
+    // ¸ú×ÙĞ§¹û¿ª¹ØµÄÉÏÒ»´Î×´Ì¬
     private bool previousEnablePixelEffect;
     private bool previousEnableCRTEffect;
 
     private void Start()
     {
-        // åˆå§‹åŒ–ä¸Šä¸€æ¬¡çŠ¶æ€
+        // ³õÊ¼»¯ÉÏÒ»´Î×´Ì¬
+        StartCoroutine(TransitionToScene(SceneName.Empty, startScene));
         previousEnablePixelEffect = enablePixelEffect;
         previousEnableCRTEffect = enableCRTEffect;
+        ISaveable saveable = this;
+        saveable.SaveableRegister();
 
-        // å¼€å§‹è¿‡æ¸¡åˆ°èµ·å§‹åœºæ™¯
-        StartCoroutine(TransitionToScene(SceneName.Empty, startScene));
+
     }
 
     private void OnEnable()
     {
-        EventHandler.contuine += OnCallContinue;
+        EventHandler.gamecontinue += OnCallContinue;
+        EventHandler.CRT += EnableCRT;
+        EventHandler.PL += EnablePixelize;
     }
+
+  
 
     private void OnDisable()
     {
-        EventHandler.contuine -= OnCallContinue;
+        EventHandler.gamecontinue -= OnCallContinue;
+        EventHandler.CRT -= EnableCRT;
+        EventHandler.PL -= EnablePixelize;
     }
-
     private void OnCallContinue()
     {
         StartCoroutine(TransitionToScene(startScene, currentScene));
     }
 
-    /// <summary>
-    /// ä»å½“å‰åœºæ™¯è¿‡æ¸¡åˆ°ä¸»ç•Œé¢
-    /// </summary>
-    public void ComeToMainInterface()
+    public void cometoMainInterface()
     {
         StartCoroutine(TransitionToScene(currentScene, startScene));
     }
-
-    /// <summary>
-    /// åœºæ™¯è¿‡æ¸¡æ–¹æ³•
-    /// </summary>
     public void Transition(SceneName from, SceneName to)
     {
         currentScene = to;
@@ -76,36 +75,60 @@ public class TransitionManager : Singleton<TransitionManager>
             StartCoroutine(TransitionToScene(from, to));
     }
 
-    /// <summary>
-    /// åœºæ™¯è¿‡æ¸¡åç¨‹
-    /// </summary>
     private IEnumerator TransitionToScene(SceneName sfrom, SceneName sto)
     {
         string from = sfrom.ToString();
         string to = sto.ToString();
-        yield return Fade(1);
 
-        if (sfrom != SceneName.Empty)
+        if(!enablePixelEffect)
+            yield return Fade(1);
+        else
+            yield return Pl(0.15f);
+
+        if (sfrom != SceneName.Empty)//
         {
             EventHandler.CallBeforeSceneUnLoadEvent();
-            yield return SceneManager.UnloadSceneAsync(from); // å¸è½½å‰ä¸€ä¸ªåœºæ™¯
+            yield return SceneManager.UnloadSceneAsync(from);//Çå³ıÇ°Ò»¸ö³¡¾°
         }
 
-        yield return SceneManager.LoadSceneAsync(to, LoadSceneMode.Additive); // åŠ è½½æ–°åœºæ™¯
+        yield return SceneManager.LoadSceneAsync(to, LoadSceneMode.Additive);//¼ÓÔØÁíÒ»¸ö³¡¾°
 
-        Scene newScene = SceneManager.GetSceneAt(SceneManager.sceneCount - 1);
-        SceneManager.SetActiveScene(newScene); // æ¿€æ´»æ–°åœºæ™¯
+        Scene NewScene = SceneManager.GetSceneAt(SceneManager.sceneCount - 1);
+        SceneManager.SetActiveScene(NewScene);//¼¤»î³¡¾°
 
         EventHandler.CallAfterSceneLoadedEvent();
-        yield return Fade(0);
+        if (!enablePixelEffect)
+            yield return Fade(0);
+        else
+            yield return Pl(0.0001f);
+        
     }
 
-    /// <summary>
-    /// æ·¡å…¥æ·¡å‡ºåç¨‹
-    /// </summary>
+    private IEnumerator Pl(float plAlpha)
+    {
+
+        isFade = true;
+
+        fadeCanvasGroup.blocksRaycasts = true;
+
+        float speed = Mathf.Abs(adjustableMaxPixelSize - plAlpha) / PLDuration;
+
+        while (!Mathf.Approximately(adjustableMaxPixelSize, plAlpha))
+        {
+            adjustableMaxPixelSize = Mathf.MoveTowards(adjustableMaxPixelSize,plAlpha, speed * Time.deltaTime);
+            yield return null;
+        }
+        fadeCanvasGroup.blocksRaycasts = false;
+
+        isFade = false;
+
+    }
+
     private IEnumerator Fade(float targetAlpha)
     {
+
         isFade = true;
+
         fadeCanvasGroup.blocksRaycasts = true;
 
         float speed = Mathf.Abs(fadeCanvasGroup.alpha - targetAlpha) / fadeDuration;
@@ -115,93 +138,107 @@ public class TransitionManager : Singleton<TransitionManager>
             fadeCanvasGroup.alpha = Mathf.MoveTowards(fadeCanvasGroup.alpha, targetAlpha, speed * Time.deltaTime);
             yield return null;
         }
-
         fadeCanvasGroup.blocksRaycasts = false;
+
         isFade = false;
+
     }
 
-    /// <summary>
-    /// æ³¨å†Œ PixelizeRenderFeature
-    /// </summary>
+    public GameSaveData GenerateSaveData()
+    {
+        GameSaveData saveData = new GameSaveData();
+        saveData.currentScene = currentScene;
+        return saveData;
+    }
+
+    public void RestoreGameData(GameSaveData SaveData)
+    {
+        currentScene = SaveData.currentScene;
+        Transition(SceneName.½çÃæ,SaveData.currentScene);
+    }
+
     public void RegisterPixelizeFeature(PixelizeRenderFeature feature)
     {
         if (pixelizeFeature == null)
         {
             pixelizeFeature = feature;
-            Debug.Log("PixelizeRenderFeature å·²æ³¨å†Œåˆ° TransitionManager.");
+            Debug.Log("PixelizeRenderFeature ÒÑ×¢²áµ½ TransitionManager.");
         }
         else if (pixelizeFeature != feature)
         {
-            Debug.LogWarning("å¦ä¸€ä¸ª PixelizeRenderFeature å°è¯•æ³¨å†Œã€‚");
+            Debug.LogWarning("ÁíÒ»¸ö PixelizeRenderFeature ³¢ÊÔ×¢²á¡£");
         }
-        // å¦‚æœæ˜¯åŒä¸€ä¸ªå®ä¾‹ï¼Œä»€ä¹ˆéƒ½ä¸åš
+        // Èç¹ûÊÇÍ¬Ò»¸öÊµÀı£¬Ê²Ã´¶¼²»×ö
     }
 
     /// <summary>
-    /// æ³¨å†Œ CRTRenderFeature
+    /// ×¢²á CRTRenderFeature
     /// </summary>
     public void RegisterCRTRenderFeature(CRTRenderFeature feature)
     {
         if (crtFeature == null)
         {
             crtFeature = feature;
-            Debug.Log("CRTRenderFeature å·²æ³¨å†Œåˆ° TransitionManager.");
+            Debug.Log("CRTRenderFeature ÒÑ×¢²áµ½ TransitionManager.");
         }
         else if (crtFeature != feature)
         {
-            Debug.LogWarning("å¦ä¸€ä¸ª CRTRenderFeature å°è¯•æ³¨å†Œã€‚");
+            Debug.LogWarning("ÁíÒ»¸ö CRTRenderFeature ³¢ÊÔ×¢²á¡£");
         }
-        // å¦‚æœæ˜¯åŒä¸€ä¸ªå®ä¾‹ï¼Œä»€ä¹ˆéƒ½ä¸åš
+        // Èç¹ûÊÇÍ¬Ò»¸öÊµÀı£¬Ê²Ã´¶¼²»×ö
     }
 
     /// <summary>
-    /// å¯ç”¨æˆ–ç¦ç”¨ Pixelize ç‰¹æ•ˆ
+    /// ÆôÓÃ»ò½ûÓÃ Pixelize ÌØĞ§
     /// </summary>
     public void EnablePixelize(bool enable)
     {
         if (pixelizeFeature != null)
         {
-            pixelizeFeature.SetActive(enable); // ä½¿ç”¨ SetActive æ–¹æ³•
-            Debug.Log($"PixelizeRenderFeature å·²è¢« {(enable ? "å¯ç”¨" : "ç¦ç”¨")}.");
+            pixelizeFeature.SetActive(enable); // Ê¹ÓÃ SetActive ·½·¨
+            enablePixelEffect = enable;//ÎÒĞ´µÄ£¬²âÊÔÒ»ÏÂ
+            Debug.Log($"PixelizeRenderFeature ÒÑ±» {(enable ? "ÆôÓÃ" : "½ûÓÃ")}.");
         }
         else
         {
-            Debug.LogWarning("PixelizeRenderFeature å°šæœªæ³¨å†Œ.");
+            Debug.LogWarning("PixelizeRenderFeature ÉĞÎ´×¢²á.");
         }
     }
 
     /// <summary>
-    /// å¯ç”¨æˆ–ç¦ç”¨ CRT ç‰¹æ•ˆ
+    /// ÆôÓÃ»ò½ûÓÃ CRT ÌØĞ§
     /// </summary>
     public void EnableCRT(bool enable)
     {
         if (crtFeature != null)
         {
-            crtFeature.SetActive(enable); // ä½¿ç”¨ SetActive æ–¹æ³•
-            Debug.Log($"CRTRenderFeature å·²è¢« {(enable ? "å¯ç”¨" : "ç¦ç”¨")}.");
+            crtFeature.SetActive(enable); // Ê¹ÓÃ SetActive ·½·¨
+            enableCRTEffect = enable;//ÎÒĞ´µÄ²âÊÔÒ»ÏÂ
+
+            Debug.Log($"CRTRenderFeature ÒÑ±» {(enable ? "ÆôÓÃ" : "½ûÓÃ")}.");
         }
         else
         {
-            Debug.LogWarning("CRTRenderFeature å°šæœªæ³¨å†Œ.");
+            Debug.LogWarning("CRTRenderFeature ÉĞÎ´×¢²á.");
         }
     }
 
     private void Update()
     {
-        // å®æ—¶æ§åˆ¶åƒç´ åŒ–å’ŒCRTæ•ˆæœçš„å¼€å…³
+        // ÊµÊ±¿ØÖÆÏñËØ»¯ºÍCRTĞ§¹ûµÄ¿ª¹Ø
         if (pixelizeFeature != null)
         {
             pixelizeFeature.maxPixelSize = adjustableMaxPixelSize;
         }
 
-        // æ£€æŸ¥å¹¶åº”ç”¨ Pixelize æ•ˆæœçš„å¼€å…³
+        // ¼ì²é²¢Ó¦ÓÃ Pixelize Ğ§¹ûµÄ¿ª¹Ø
         if (enablePixelEffect != previousEnablePixelEffect)
         {
             EnablePixelize(enablePixelEffect);
             previousEnablePixelEffect = enablePixelEffect;
         }
 
-        // æ£€æŸ¥å¹¶åº”ç”¨ CRT æ•ˆæœçš„å¼€å…³
+        // ¼ì²é²¢Ó¦ÓÃ CRT Ğ§¹ûµÄ¿ª¹Ø
         if (enableCRTEffect != previousEnableCRTEffect)
         {
             EnableCRT(enableCRTEffect);

@@ -1,11 +1,13 @@
-using System.Collections;
+//using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
-using static UnityEditor.Profiling.RawFrameDataView;
+//using static UnityEditor.Profiling.RawFrameDataView;
 
 public class InventoryManager : Singleton<InventoryManager>, ISaveable
 {
     private int startItem;
+    private bool getphone;
+    private bool getmoney;
     public ItemDataList_SO itemData;
     [SerializeField] List<ItemName> itemList = new List<ItemName>();
 
@@ -74,7 +76,7 @@ public class InventoryManager : Singleton<InventoryManager>, ISaveable
 
     public void AddItemName(ItemName itemName)
     {
-        
+        CheckPhoneMoney(itemName);
         if (!itemList.Contains(itemName))
         {
             itemList.Add(itemName);
@@ -128,18 +130,35 @@ public class InventoryManager : Singleton<InventoryManager>, ISaveable
         return itemList.Count;
     }
 
+    public void CheckPhoneMoney(ItemName itemName)
+    {
+        if(itemName == ItemName.phone)
+        {
+            getphone = true;
+        }
+        if(itemName == ItemName.money)
+        {
+            getmoney = true;
+        }
+        if(getphone && getmoney)
+        {
+            Debug.Log("end");
+            EventHandler.CallPassEvent(EventName.end);
+        }
+    }
+
 
     public GameSaveData GenerateSaveData()
     {
         GameSaveData saveData = new GameSaveData();
-        saveData.startItem = startItem;
-        saveData.itemList = itemList;
+        saveData.startItem = this.startItem;
+        saveData.itemList = this.itemList;
         return saveData;
     }
 
     public void RestoreGameData(GameSaveData SaveData)
     {
-        startItem = SaveData.startItem;
-        itemList = SaveData.itemList;
+        this.startItem = SaveData.startItem;
+        this.itemList = SaveData.itemList;
     }
 }

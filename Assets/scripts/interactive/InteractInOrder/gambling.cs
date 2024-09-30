@@ -55,8 +55,8 @@ public class gambling : interactive
 
         if (isEnd)
         {
-            string gamename  = gameName.ToString();
-            EventHandler.CallGamePassEvent(gamename);
+            //string gamename  = gameName.ToString();
+            EventHandler.CallGamePassEvent(gameName);
             EventHandler.CallPassEvent(eventName);
             OnFinish?.Invoke();
         }

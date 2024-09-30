@@ -7,6 +7,28 @@ public class SettingsManager : MonoBehaviour
     public Button openSettingsButton; // 触发打开设置面板的按钮
     public Button closeSettingsButton; // 触发关闭设置面板的按钮
 
+    private void OnEnable()
+    {
+        EventHandler.StartNewGameEvent += OnstartNewGame;
+        EventHandler.gamecontinue += Ongamecontinue;
+    }
+
+    private void OnDisable()
+    {
+        EventHandler.StartNewGameEvent -= OnstartNewGame;
+        EventHandler.gamecontinue -= Ongamecontinue;
+    }
+
+    private void Ongamecontinue()
+    {
+        openSettingsButton.enabled = true;
+    }
+
+    private void OnstartNewGame()
+    {
+        openSettingsButton.enabled = true;
+    }
+
     void Start()
     {
         // 确保面板在开始时隐藏
@@ -27,5 +49,12 @@ public class SettingsManager : MonoBehaviour
     {
         settingsPanel.SetActive(false); // 隐藏设置面板
         EventHandler.CallGameStateChangeEvent(GameState.GamePlay);
+    }
+
+    public void gobacktomainMenu()
+    {
+        settingsPanel.SetActive(false);
+        EventHandler.CallBackTomainMenu();
+        SaveLoadManager.Instance.Save();
     }
 }
