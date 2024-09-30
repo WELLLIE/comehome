@@ -166,12 +166,12 @@ public class EventHandler
         gobacktomainMenu?.Invoke();
     }
 
-    public static event Action<bool> CRT;
+    public static event Action<bool> CRT;//用于crt
     public static void CallCRT(bool CRTenable)
     {
         CRT?.Invoke(CRTenable);
     }
-    public static event Action<bool> PL;
+    public static event Action<bool> PL;//用于PL
     public static void CallPL(bool PLenable)
     {
         PL?.Invoke(PLenable);

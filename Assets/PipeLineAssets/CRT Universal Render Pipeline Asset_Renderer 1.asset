@@ -1,6 +1,10 @@
 %YAML 1.1
 %TAG !u! tag:unity3d.com,2011:
+<<<<<<<< HEAD:Assets/PipeLineAssets/CRT Universal Render Pipeline Asset_Renderer 1.asset
 --- !u!114 &-6818695311923958189
+========
+--- !u!114 &-4937386533638137456
+>>>>>>>> a2466d093585699ccc246d82f23c2fdb88aba895:Assets/PipeLineAssets/Main Renderer 1.asset
 MonoBehaviour:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
@@ -9,20 +13,13 @@ MonoBehaviour:
   m_GameObject: {fileID: 0}
   m_Enabled: 1
   m_EditorHideFlags: 0
+<<<<<<<< HEAD:Assets/PipeLineAssets/CRT Universal Render Pipeline Asset_Renderer 1.asset
   m_Script: {fileID: 11500000, guid: 2ade85bba4c9d3e47a0dfdda2888f75a, type: 3}
   m_Name: RenderFeatureure
   m_EditorClassIdentifier: 
-  m_Active: 0
+  m_Active: 1
   crtMaterial: {fileID: 2100000, guid: 4a8d32f99c125654b9dc6cf5e8cf23a1, type: 2}
---- !u!114 &-4937386533638137456
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 0}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
+========
   m_Script: {fileID: 11500000, guid: cfa5e9fbf74a75547b81d0073a5b36bd, type: 3}
   m_Name: PixelizeRenderFeature
   m_EditorClassIdentifier: 
@@ -30,6 +27,7 @@ MonoBehaviour:
   pixelizeMaterial: {fileID: 2100000, guid: 2f807f9f6be3e6644aa44170c1cbbb8d, type: 2}
   maxPixelSize: 0.0001
   fadeScale: 7
+>>>>>>>> a2466d093585699ccc246d82f23c2fdb88aba895:Assets/PipeLineAssets/Main Renderer 1.asset
 --- !u!114 &-2082441759327788221
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -56,14 +54,22 @@ MonoBehaviour:
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 11145981673336645838492a2d98e247, type: 3}
-  m_Name: New Universal Render Pipeline Asset_Renderer
+<<<<<<<< HEAD:Assets/PipeLineAssets/CRT Universal Render Pipeline Asset_Renderer 1.asset
+  m_Name: CRT Universal Render Pipeline Asset_Renderer 1
+========
+  m_Name: Main Renderer 1
+>>>>>>>> a2466d093585699ccc246d82f23c2fdb88aba895:Assets/PipeLineAssets/Main Renderer 1.asset
   m_EditorClassIdentifier: 
   debugShaders:
     debugReplacementPS: {fileID: 4800000, guid: cf852408f2e174538bcd9b7fda1c5ae7, type: 3}
   m_RendererFeatures:
-  - {fileID: -4937386533638137456}
+<<<<<<<< HEAD:Assets/PipeLineAssets/CRT Universal Render Pipeline Asset_Renderer 1.asset
   - {fileID: -6818695311923958189}
-  m_RendererFeatureMap: 9099b3671be17abb53ae26a5bd205fa1
+  m_RendererFeatureMap: 53ae26a5bd205fa1
+========
+  - {fileID: -4937386533638137456}
+  m_RendererFeatureMap: 9099b3671be17abb
+>>>>>>>> a2466d093585699ccc246d82f23c2fdb88aba895:Assets/PipeLineAssets/Main Renderer 1.asset
   m_UseNativeRenderPass: 0
   m_TransparencySortMode: 0
   m_TransparencySortAxis: {x: 0, y: 1, z: 0}

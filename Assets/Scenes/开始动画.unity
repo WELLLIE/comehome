@@ -134,7 +134,7 @@ GameObject:
   - component: {fileID: 164315562}
   - component: {fileID: 164315564}
   - component: {fileID: 164315563}
-  m_Layer: 5
+  m_Layer: 6
   m_Name: Text (Legacy)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -214,7 +214,7 @@ GameObject:
   - component: {fileID: 296468598}
   - component: {fileID: 296468600}
   - component: {fileID: 296468599}
-  m_Layer: 5
+  m_Layer: 6
   m_Name: Text (Legacy)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -295,7 +295,7 @@ GameObject:
   - component: {fileID: 440830789}
   - component: {fileID: 440830788}
   - component: {fileID: 440830787}
-  m_Layer: 5
+  m_Layer: 6
   m_Name: canvas
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -395,7 +395,7 @@ GameObject:
   - component: {fileID: 479428652}
   - component: {fileID: 479428651}
   - component: {fileID: 479428653}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: "\u80CC\u666F"
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -498,7 +498,7 @@ GameObject:
   m_Component:
   - component: {fileID: 489477444}
   - component: {fileID: 489477445}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: "\u72EC\u767DUI(3)"
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -585,7 +585,7 @@ GameObject:
   - component: {fileID: 585685919}
   - component: {fileID: 585685920}
   - component: {fileID: 585685921}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: "\u4E3B\u89D2"
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -705,7 +705,7 @@ GameObject:
   m_Component:
   - component: {fileID: 873179889}
   - component: {fileID: 873179890}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: "\u72EC\u767DUI(2)"
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -789,7 +789,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 898305487}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: "\u52A8\u753B\u754C\u9762"
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -824,7 +824,7 @@ GameObject:
   m_Component:
   - component: {fileID: 1018131206}
   - component: {fileID: 1018131207}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: TimeEvent
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -875,7 +875,7 @@ GameObject:
   - component: {fileID: 1230200268}
   - component: {fileID: 1230200270}
   - component: {fileID: 1230200269}
-  m_Layer: 5
+  m_Layer: 6
   m_Name: Text (Legacy)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -954,7 +954,7 @@ GameObject:
   m_Component:
   - component: {fileID: 1325755426}
   - component: {fileID: 1325755425}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: "\u5F00\u573A01"
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -1038,7 +1038,7 @@ GameObject:
   m_Component:
   - component: {fileID: 1360380932}
   - component: {fileID: 1360380931}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: "\u72EC\u767DUI"
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -1125,7 +1125,7 @@ GameObject:
   - component: {fileID: 1517191612}
   - component: {fileID: 1517191611}
   - component: {fileID: 1517191610}
-  m_Layer: 5
+  m_Layer: 6
   m_Name: canvas
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -1224,7 +1224,7 @@ GameObject:
   m_Component:
   - component: {fileID: 1524767294}
   - component: {fileID: 1524767293}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: animatorManager
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -1279,7 +1279,7 @@ GameObject:
   - component: {fileID: 1666119176}
   - component: {fileID: 1666119175}
   - component: {fileID: 1666119174}
-  m_Layer: 5
+  m_Layer: 6
   m_Name: canvas
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -1378,7 +1378,7 @@ GameObject:
   m_Component:
   - component: {fileID: 1857008755}
   - component: {fileID: 1857008754}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: TextAnimator
   m_TagString: Untagged
   m_Icon: {fileID: 0}

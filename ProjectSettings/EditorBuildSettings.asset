@@ -167,6 +167,9 @@ EditorBuildSettings:
   - enabled: 1
     path: "Assets/Scenes/\u5F00\u59CB\u52A8\u753B.unity"
     guid: 776605eee7cf69442a48b3540a856668
+  - enabled: 1
+    path: "Assets/Scenes/\u52A8\u753B/\u7ED3\u675F\u52A8\u753B.unity"
+    guid: 69738bb70199d4c4fa4f6d7b136e2e88
   - enabled: 0
     path: 
     guid: 00000000000000000000000000000000

@@ -59,6 +59,12 @@ public class TransitionManager : Singleton<TransitionManager>, ISaveable
         EventHandler.CRT -= EnableCRT;
         EventHandler.PL -= EnablePixelize;
     }
+
+    public void OnSameSceneaTransition(GameObject objecttrue)
+    {
+        StartCoroutine(SameSceneaTransition(objecttrue));
+    }
+
     private void OnCallContinue()
     {
         StartCoroutine(TransitionToScene(startScene, currentScene));
@@ -73,6 +79,13 @@ public class TransitionManager : Singleton<TransitionManager>, ISaveable
         currentScene = to;
         if (!isFade)
             StartCoroutine(TransitionToScene(from, to));
+    }
+
+    public IEnumerator SameSceneaTransition(GameObject gameObjecttrue)//相同场景下的转换
+    {
+        yield return Pl(0.15f);
+        gameObjecttrue.SetActive(true);
+        yield return Pl(0.0001f);
     }
 
     private IEnumerator TransitionToScene(SceneName sfrom, SceneName sto)
