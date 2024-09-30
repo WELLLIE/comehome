@@ -30,7 +30,7 @@ Material:
     - _Distortion: 0
     - _NoiseIntensity: 1
     - _ScanlineCount: 240
-    - _ScanlineIntensity: 1
+    - _ScanlineIntensity: 0.1
     - _ScanlineSpeed: 0
     m_Colors: []
   m_BuildTextureStacks: []
