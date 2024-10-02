@@ -200,8 +200,8 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 259189526}
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 0, y: 1, z: 0}
-  m_LocalScale: {x: 0.785, y: 0.785, z: 0.96464}
+  m_LocalPosition: {x: 0.03, y: 0.9, z: 0}
+  m_LocalScale: {x: 0.7760979, y: 0.7760979, z: 0.9537008}
   m_ConstrainProportionsScale: 0
   m_Children:
   - {fileID: 578260435}
@@ -311,7 +311,7 @@ BoxCollider2D:
   m_IsTrigger: 1
   m_UsedByEffector: 0
   m_UsedByComposite: 0
-  m_Offset: {x: -5.5976934, y: -4.777649}
+  m_Offset: {x: -5.5976934, y: -4.307472}
   m_SpriteTilingProperty:
     border: {x: 0, y: 0, z: 0, w: 0}
     pivot: {x: 0, y: 0}
@@ -322,7 +322,7 @@ BoxCollider2D:
     adaptiveTiling: 0
   m_AutoTiling: 0
   serializedVersion: 2
-  m_Size: {x: 11.339687, y: 9.200441}
+  m_Size: {x: 11.339687, y: 8.260088}
   m_EdgeRadius: 0
 --- !u!1 &783179571
 GameObject:
