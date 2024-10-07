@@ -13,6 +13,7 @@ public class animatorData : MonoBehaviour
     {
         thistransform = GetComponent<Transform>();
         animator = GetComponent<Animator>();
+        if(animator != null )
         animator.enabled = false;
     }
 }

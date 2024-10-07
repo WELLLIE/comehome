@@ -479,7 +479,7 @@ SpriteRenderer:
   m_AutoUVMaxDistance: 0.5
   m_AutoUVMaxAngle: 89
   m_LightmapParameters: {fileID: 0}
-  m_SortingLayerID: 69753583
+  m_SortingLayerID: -142111975
   m_SortingLayer: 4
   m_SortingOrder: 2
   m_Sprite: {fileID: 21300000, guid: e895c1b3c47ae534f86c486ff806fe2f, type: 3}
@@ -623,11 +623,11 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 930e7b4dea24928429290cf8b62a1c32, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  startScene: 47
+  startScene: 32
   fadeCanvasGroup: {fileID: 466059554}
   fadeDuration: 0.15
   PLDuration: 0.2
-  adjustableMaxPixelSize: 0.1
+  adjustableMaxPixelSize: 0.0001
   enablePixelEffect: 0
   enableCRTEffect: 0
 --- !u!4 &159941748
@@ -1160,7 +1160,7 @@ AudioSource:
   m_Enabled: 1
   serializedVersion: 4
   OutputAudioMixerGroup: {fileID: 0}
-  m_audioClip: {fileID: 8300000, guid: b13dd2accd1bbe14ca99a8b724c1a6a4, type: 3}
+  m_audioClip: {fileID: 8300000, guid: 0fb0af3a6787d134a969acc21950b5ee, type: 3}
   m_PlayOnAwake: 1
   m_Volume: 1
   m_Pitch: 1
@@ -1361,7 +1361,7 @@ SpriteRenderer:
   m_AutoUVMaxDistance: 0.5
   m_AutoUVMaxAngle: 89
   m_LightmapParameters: {fileID: 0}
-  m_SortingLayerID: 69753583
+  m_SortingLayerID: -142111975
   m_SortingLayer: 4
   m_SortingOrder: 0
   m_Sprite: {fileID: 21300000, guid: fff70835bb1e17546aec7cdb0d1db05a, type: 3}
@@ -1432,7 +1432,7 @@ GameObject:
   - component: {fileID: 466059556}
   - component: {fileID: 466059555}
   - component: {fileID: 466059554}
-  m_Layer: 5
+  m_Layer: 0
   m_Name: Panel
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -1580,7 +1580,7 @@ SpriteRenderer:
   m_AutoUVMaxAngle: 89
   m_LightmapParameters: {fileID: 0}
   m_SortingLayerID: 69753583
-  m_SortingLayer: 4
+  m_SortingLayer: 0
   m_SortingOrder: 0
   m_Sprite: {fileID: 21300000, guid: 2062bad87b6d19642ba38320b13ba721, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
@@ -1830,7 +1830,7 @@ Canvas:
   m_OverridePixelPerfect: 0
   m_SortingBucketNormalizedSize: 0
   m_AdditionalShaderChannelsFlag: 0
-  m_SortingLayerID: 69753583
+  m_SortingLayerID: -142111975
   m_SortingOrder: 2
   m_TargetDisplay: 0
 --- !u!224 &617611817
@@ -3441,7 +3441,7 @@ SpriteRenderer:
   m_AutoUVMaxDistance: 0.5
   m_AutoUVMaxAngle: 89
   m_LightmapParameters: {fileID: 0}
-  m_SortingLayerID: 69753583
+  m_SortingLayerID: -142111975
   m_SortingLayer: 4
   m_SortingOrder: 0
   m_Sprite: {fileID: 21300000, guid: 3f938891e2d45e14c83cbda6c157fcb7, type: 3}
@@ -3515,7 +3515,7 @@ GameObject:
   - component: {fileID: 1484117711}
   - component: {fileID: 1484117710}
   - component: {fileID: 1484117709}
-  m_Layer: 5
+  m_Layer: 0
   m_Name: Fade Canvas
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -3580,7 +3580,7 @@ Canvas:
   m_OverridePixelPerfect: 0
   m_SortingBucketNormalizedSize: 0
   m_AdditionalShaderChannelsFlag: 0
-  m_SortingLayerID: 69753583
+  m_SortingLayerID: -142111975
   m_SortingOrder: 0
   m_TargetDisplay: 0
 --- !u!224 &1484117712
@@ -3674,7 +3674,7 @@ SpriteRenderer:
   m_AutoUVMaxDistance: 0.5
   m_AutoUVMaxAngle: 89
   m_LightmapParameters: {fileID: 0}
-  m_SortingLayerID: 69753583
+  m_SortingLayerID: -142111975
   m_SortingLayer: 4
   m_SortingOrder: 1
   m_Sprite: {fileID: 21300000, guid: abfcf8fcf0c191a4bab1830bef685e76, type: 3}
@@ -3733,8 +3733,8 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   audioClips:
-  - {fileID: 8300000, guid: b13dd2accd1bbe14ca99a8b724c1a6a4, type: 3}
-  - {fileID: 8300000, guid: 110a6c221c3a34b48b5c82a36e14e34d, type: 3}
+  - {fileID: 8300000, guid: 0fb0af3a6787d134a969acc21950b5ee, type: 3}
+  - {fileID: 8300000, guid: 0fb0af3a6787d134a969acc21950b5ee, type: 3}
   audioSource: {fileID: 418188217}
 --- !u!1 &1519324087
 GameObject:
@@ -3806,7 +3806,7 @@ SpriteRenderer:
   m_AutoUVMaxDistance: 0.5
   m_AutoUVMaxAngle: 89
   m_LightmapParameters: {fileID: 0}
-  m_SortingLayerID: 69753583
+  m_SortingLayerID: -142111975
   m_SortingLayer: 4
   m_SortingOrder: 1
   m_Sprite: {fileID: 21300000, guid: fea41450ae48dc345ac3dd5174204c06, type: 3}
@@ -3992,7 +3992,7 @@ SpriteRenderer:
   m_AutoUVMaxAngle: 89
   m_LightmapParameters: {fileID: 0}
   m_SortingLayerID: 69753583
-  m_SortingLayer: 4
+  m_SortingLayer: 0
   m_SortingOrder: 2
   m_Sprite: {fileID: 21300000, guid: 2062bad87b6d19642ba38320b13ba721, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
@@ -4197,7 +4197,7 @@ SpriteRenderer:
   m_AutoUVMaxAngle: 89
   m_LightmapParameters: {fileID: 0}
   m_SortingLayerID: 69753583
-  m_SortingLayer: 4
+  m_SortingLayer: 0
   m_SortingOrder: 0
   m_Sprite: {fileID: 21300000, guid: 2062bad87b6d19642ba38320b13ba721, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
@@ -4347,7 +4347,7 @@ SpriteRenderer:
   m_AutoUVMaxAngle: 89
   m_LightmapParameters: {fileID: 0}
   m_SortingLayerID: 69753583
-  m_SortingLayer: 4
+  m_SortingLayer: 0
   m_SortingOrder: 0
   m_Sprite: {fileID: 21300000, guid: 8f13083bd55881e4ca9054a4b37d0505, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
@@ -4827,7 +4827,7 @@ SpriteRenderer:
   m_AutoUVMaxAngle: 89
   m_LightmapParameters: {fileID: 0}
   m_SortingLayerID: 69753583
-  m_SortingLayer: 4
+  m_SortingLayer: 0
   m_SortingOrder: 0
   m_Sprite: {fileID: 21300000, guid: 74dc1dd8f88d4754ea3826caf7c25fcf, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}

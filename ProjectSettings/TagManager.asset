@@ -4,21 +4,17 @@
 TagManager:
   serializedVersion: 2
   tags:
+  - "\u9053\u5177\u4ECB\u7ECD\u6846"
+  - Teleport
+  - DialogueManager
   - Item
   - Interactive
-  - openable
-  - Teleport
-  - circuitPrefabs
-  - Number
-  - MultipleInteractions
   - Character
-  - DialogueManager
-  - "\u9053\u5177\u4ECB\u7ECD\u6846"
   layers:
   - Default
   - TransparentFX
   - Ignore Raycast
-  - Scene
+  - 
   - Water
   - UI
   - CRT
@@ -52,14 +48,14 @@ TagManager:
     uniqueID: 0
     locked: 0
   - name: back
-    uniqueID: 421823047
+    uniqueID: 4012121755
     locked: 0
   - name: mid
-    uniqueID: 826748131
+    uniqueID: 968256673
     locked: 0
   - name: front
-    uniqueID: 362349773
+    uniqueID: 109300581
     locked: 0
   - name: fronter
-    uniqueID: 69753583
+    uniqueID: 4152855321
     locked: 0

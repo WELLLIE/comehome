@@ -9,4 +9,5 @@ public interface ISaveable
     GameSaveData GenerateSaveData();
 
     void RestoreGameData(GameSaveData SaveData);
+    void ResetToInitialState();
 }

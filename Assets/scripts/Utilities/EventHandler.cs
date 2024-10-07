@@ -166,15 +166,22 @@ public class EventHandler
         gobacktomainMenu?.Invoke();
     }
 
-    public static event Action<bool> CRT;
+    public static event Action<bool> CRT;//用于crt
     public static void CallCRT(bool CRTenable)
     {
         CRT?.Invoke(CRTenable);
     }
-    public static event Action<bool> PL;
+    public static event Action<bool> PL;//用于PL
     public static void CallPL(bool PLenable)
     {
         PL?.Invoke(PLenable);
+    }
+
+    public static event Action jiantouxiaoshi;
+
+    public static void Calljiantouxiaoshi()
+    {
+        jiantouxiaoshi?.Invoke();
     }
     //public static event Action save;
     //public static void Callsave() 

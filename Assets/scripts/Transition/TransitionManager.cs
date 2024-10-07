@@ -46,7 +46,7 @@ public class TransitionManager : Singleton<TransitionManager>, ISaveable
 
     private void OnEnable()
     {
-        EventHandler.gamecontinue += OnCallContinue;
+        //EventHandler.gamecontinue += OnCallContinue;
         EventHandler.CRT += EnableCRT;
         EventHandler.PL += EnablePixelize;
     }
@@ -55,13 +55,19 @@ public class TransitionManager : Singleton<TransitionManager>, ISaveable
 
     private void OnDisable()
     {
-        EventHandler.gamecontinue -= OnCallContinue;
+        //EventHandler.gamecontinue -= OnCallContinue;
         EventHandler.CRT -= EnableCRT;
         EventHandler.PL -= EnablePixelize;
     }
+
+    public void OnSameSceneaTransition(GameObject objecttrue)
+    {
+        StartCoroutine(SameSceneaTransition(objecttrue));
+    }
+
     private void OnCallContinue()
     {
-        StartCoroutine(TransitionToScene(startScene, currentScene));
+        //StartCoroutine(TransitionToScene(startScene, currentScene));
     }
 
     public void cometoMainInterface()
@@ -73,6 +79,13 @@ public class TransitionManager : Singleton<TransitionManager>, ISaveable
         currentScene = to;
         if (!isFade)
             StartCoroutine(TransitionToScene(from, to));
+    }
+
+    public IEnumerator SameSceneaTransition(GameObject gameObjecttrue)//相同场景下的转换
+    {
+        yield return Pl(0.15f);
+        gameObjecttrue.SetActive(true);
+        yield return Pl(0.0001f);
     }
 
     private IEnumerator TransitionToScene(SceneName sfrom, SceneName sto)
@@ -126,7 +139,7 @@ public class TransitionManager : Singleton<TransitionManager>, ISaveable
 
     private IEnumerator Fade(float targetAlpha)
     {
-
+        Debug.Log("fide");
         isFade = true;
 
         fadeCanvasGroup.blocksRaycasts = true;
@@ -244,5 +257,10 @@ public class TransitionManager : Singleton<TransitionManager>, ISaveable
             EnableCRT(enableCRTEffect);
             previousEnableCRTEffect = enableCRTEffect;
         }
+    }
+
+    public void ResetToInitialState()
+    {
+        
     }
 }

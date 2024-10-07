@@ -64,4 +64,9 @@ public class GameManager : MonoBehaviour, ISaveable
     {
         miniGameStateDict = SaveData.miniGameStateDict;
     }
+
+    public void ResetToInitialState()
+    {
+        miniGameStateDict.Clear();
+    }
 }
