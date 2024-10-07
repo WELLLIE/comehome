@@ -176,6 +176,13 @@ public class EventHandler
     {
         PL?.Invoke(PLenable);
     }
+
+    public static event Action jiantouxiaoshi;
+
+    public static void Calljiantouxiaoshi()
+    {
+        jiantouxiaoshi?.Invoke();
+    }
     //public static event Action save;
     //public static void Callsave() 
     //{

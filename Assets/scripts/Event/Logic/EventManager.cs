@@ -54,4 +54,8 @@ public class EventManager : MonoBehaviour, ISaveable
         nowEvent = SaveData.nowEvent;
     }
 
+    public void ResetToInitialState()
+    {
+        EventStateDict.Clear();
+    }
 }

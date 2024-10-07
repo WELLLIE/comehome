@@ -281,8 +281,8 @@ MonoBehaviour:
   - "\u7532\u677F\u4E0A\u597D\u50CF\u6709\u4E00\u4E2A\u8239\u5458\u6A21\u6837\u7684\u7537\u4EBA\uFF0C\u770B\u770B\u4ED6\u6709\u6CA1\u6709\u4EC0\u4E48\u529E\u6CD5\u3002"
   names:
   - "\u65C1\u767D"
-  - "\u4E3B\u89D2\uFF1A\u8FDB\u95E8\u8FD8\u5F97\u9700\u8981\u8239\u7968\u4EC0\u4E48\u7684\uFF0C\u4E5F\u6CA1\u6CD5\u76F4\u63A5\u8FDB\u53BB\u3002"
-  - "\u4E3B\u89D2\uFF1A\u7532\u677F\u4E0A\u597D\u50CF\u6709\u4E00\u4E2A\u8239\u5458\u6A21\u6837\u7684\u7537\u4EBA\uFF0C\u770B\u770B\u4ED6\u6709\u6CA1\u6709\u4EC0\u4E48\u529E\u6CD5\u3002"
+  - "\u4E3B\u89D2"
+  - "\u4E3B\u89D2"
 --- !u!4 &578260435
 Transform:
   m_ObjectHideFlags: 0
@@ -653,7 +653,7 @@ Canvas:
   m_OverridePixelPerfect: 0
   m_SortingBucketNormalizedSize: 0
   m_AdditionalShaderChannelsFlag: 0
-  m_SortingLayerID: 69753583
+  m_SortingLayerID: 109300581
   m_SortingOrder: 0
   m_TargetDisplay: 0
 --- !u!1 &1888136397
@@ -826,7 +826,7 @@ SpriteRenderer:
   m_AutoUVMaxDistance: 0.5
   m_AutoUVMaxAngle: 89
   m_LightmapParameters: {fileID: 0}
-  m_SortingLayerID: 826748131
+  m_SortingLayerID: 968256673
   m_SortingLayer: 2
   m_SortingOrder: 0
   m_Sprite: {fileID: 21300000, guid: d1a2dcad9d579794eb4357ebc44f6bcb, type: 3}

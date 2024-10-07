@@ -23,25 +23,12 @@ public class SaveLoadManager : Singleton<SaveLoadManager>
     private void OnEnable()//实现开始游戏时
     {
         EventHandler.StartNewGameEvent += OnStartNewGame;
-        EventHandler.gamecontinue += Oncontinue;
-        EventHandler.gobacktomainMenu += OngobacktomainMenu;
     }
 
     private void OnDisable()
     {
         EventHandler.StartNewGameEvent -= OnStartNewGame;
-        EventHandler.gamecontinue += Oncontinue;
-        EventHandler.gobacktomainMenu += OngobacktomainMenu;
     }
-    private void Oncontinue()
-    {
-       // Load();
-    }
-    private void OngobacktomainMenu()
-    {
-        //Save();
-    }
-
     private void OnStartNewGame()
     {
         var resultPath = jsonFolder + "data.sav";
@@ -49,6 +36,18 @@ public class SaveLoadManager : Singleton<SaveLoadManager>
         {
             File.Delete(resultPath);
         }
+        ResetGameState();//
+    }
+
+    private void ResetGameState()
+    {
+        foreach (var saveable in saveableList)
+        {
+            saveable.ResetToInitialState(); // 你需要在 ISaveable 接口中添加这个方法
+        }
+
+        // 如果需要，添加其他初始化逻辑，比如加载初始关卡
+        //InitializeGame();
     }
 
     public void Register(ISaveable saveable)
@@ -58,8 +57,6 @@ public class SaveLoadManager : Singleton<SaveLoadManager>
 
     public void Save()
     {
-
-        Debug.Log("1");
         saveDataDict.Clear();
         foreach(var saceable in saveableList)
         {
@@ -81,6 +78,7 @@ public class SaveLoadManager : Singleton<SaveLoadManager>
     public void Load()
     {
         var resultPath = jsonFolder + "data.sav";
+        Debug.Log(jsonFolder);
         if (!File.Exists(resultPath)) return;
         var stringData = File.ReadAllText(resultPath);//直接读取位置中的数据
         var jsonData = JsonConvert.DeserializeObject<Dictionary<string,GameSaveData>>(stringData);//反序列化

@@ -161,4 +161,15 @@ public class InventoryManager : Singleton<InventoryManager>, ISaveable
         this.startItem = SaveData.startItem;
         this.itemList = SaveData.itemList;
     }
+
+    public void ResetToInitialState()
+    {
+        this.startItem = 0;
+        itemList.Clear();
+        for (int i = 0; i < 5; i++)
+        {
+        
+                EventHandler.CallUpdateUIEvent(null, i);
+        }
+    }
 }

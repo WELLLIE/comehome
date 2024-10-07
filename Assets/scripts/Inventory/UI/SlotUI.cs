@@ -26,12 +26,6 @@ public class SlotUI : MonoBehaviour, IPointerClickHandler//, IPointerEnterHandle
     private bool GamePlay;
 
     private bool isSelected;
-    /*private void Start()
-    {
-        isTalking = false;
-        GamePlay = true;
-    }*/
-
     private void OnEnable()
     {
         isTalking = false;
@@ -98,6 +92,7 @@ public class SlotUI : MonoBehaviour, IPointerClickHandler//, IPointerEnterHandle
     }
     private void OnRightClick()
     {
+        EventHandler.Calljiantouxiaoshi();
         if (!isTalking && GamePlay)
         {
             EventHandler.CallIntroduceItem(currentItem);

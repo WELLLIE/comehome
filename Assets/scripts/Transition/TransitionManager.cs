@@ -46,7 +46,7 @@ public class TransitionManager : Singleton<TransitionManager>, ISaveable
 
     private void OnEnable()
     {
-        EventHandler.gamecontinue += OnCallContinue;
+        //EventHandler.gamecontinue += OnCallContinue;
         EventHandler.CRT += EnableCRT;
         EventHandler.PL += EnablePixelize;
     }
@@ -55,7 +55,7 @@ public class TransitionManager : Singleton<TransitionManager>, ISaveable
 
     private void OnDisable()
     {
-        EventHandler.gamecontinue -= OnCallContinue;
+        //EventHandler.gamecontinue -= OnCallContinue;
         EventHandler.CRT -= EnableCRT;
         EventHandler.PL -= EnablePixelize;
     }
@@ -67,7 +67,7 @@ public class TransitionManager : Singleton<TransitionManager>, ISaveable
 
     private void OnCallContinue()
     {
-        StartCoroutine(TransitionToScene(startScene, currentScene));
+        //StartCoroutine(TransitionToScene(startScene, currentScene));
     }
 
     public void cometoMainInterface()
@@ -139,7 +139,7 @@ public class TransitionManager : Singleton<TransitionManager>, ISaveable
 
     private IEnumerator Fade(float targetAlpha)
     {
-
+        Debug.Log("fide");
         isFade = true;
 
         fadeCanvasGroup.blocksRaycasts = true;
@@ -257,5 +257,10 @@ public class TransitionManager : Singleton<TransitionManager>, ISaveable
             EnableCRT(enableCRTEffect);
             previousEnableCRTEffect = enableCRTEffect;
         }
+    }
+
+    public void ResetToInitialState()
+    {
+        
     }
 }

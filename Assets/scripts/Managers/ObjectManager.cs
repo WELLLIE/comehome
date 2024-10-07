@@ -2,7 +2,7 @@ using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
 
-public class ObjectManager : MonoBehaviour,ISaveable
+public class ObjectManager : MonoBehaviour, ISaveable
 {
     private Dictionary<ItemName,bool>itemAvailableDict = new Dictionary<ItemName,bool>();
 
@@ -124,5 +124,12 @@ public class ObjectManager : MonoBehaviour,ISaveable
         this.itemAvailableDict = SaveData.itemAvailableDict;
         this.interactiveStateDict = SaveData.interactiveStateDict;
         this.MultipleInteractionsDict = SaveData.MultipleInteractionsDict;
+    }
+
+    public void ResetToInitialState()
+    {
+        this.itemAvailableDict.Clear();
+        this.interactiveStateDict.Clear();
+        this.MultipleInteractionsDict.Clear();
     }
 }

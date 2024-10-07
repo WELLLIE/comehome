@@ -12,6 +12,22 @@ public class cup : Item
     public Sprite image2; // 第二张图片
     public float blinkDuration = 0.5f; // 闪烁的间隔时间
     public int blinkCount = 5; // 闪烁次数
+
+    private void OnEnable()
+    {
+        EventHandler.jiantouxiaoshi += Calljiantouxiaoshi;
+    }
+
+    private void OnDisable()
+    {
+        EventHandler.jiantouxiaoshi -= Calljiantouxiaoshi;
+    }
+
+    private void Calljiantouxiaoshi()
+    {
+        spriteRenderer.enabled = false;
+    }
+
     private void Start()
     {
         thisspriteRenderer = GetComponent<SpriteRenderer>();

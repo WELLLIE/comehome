@@ -3,7 +3,13 @@
 --- !u!78 &1
 TagManager:
   serializedVersion: 2
-  tags: []
+  tags:
+  - "\u9053\u5177\u4ECB\u7ECD\u6846"
+  - Teleport
+  - DialogueManager
+  - Item
+  - Interactive
+  - Character
   layers:
   - Default
   - TransparentFX
@@ -40,4 +46,16 @@ TagManager:
   m_SortingLayers:
   - name: Default
     uniqueID: 0
+    locked: 0
+  - name: back
+    uniqueID: 4012121755
+    locked: 0
+  - name: mid
+    uniqueID: 968256673
+    locked: 0
+  - name: front
+    uniqueID: 109300581
+    locked: 0
+  - name: fronter
+    uniqueID: 4152855321
     locked: 0

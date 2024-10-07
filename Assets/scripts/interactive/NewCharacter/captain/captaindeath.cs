@@ -32,6 +32,7 @@ public class captaindeath : interactive
 
     protected override void OnClickedAction()
     {
+        isDone = true;
         TransitionManager.Instance.Transition(SceneNamefrom, SceneNameto);
     }
 }
