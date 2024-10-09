@@ -173,18 +173,18 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   SceneNamefrom: 56
-  SceneNameto: 29
+  SceneNameto: 58
   backgrounds:
   - {fileID: 715429432}
   - {fileID: 1045421435}
   - {fileID: 1776941923}
   - {fileID: 1008331317}
   - {fileID: 2051295196}
-  Time1: 3
-  Time2: 2
-  Time3: 1.5
+  Time1: 1
+  Time2: 1
+  Time3: 1
   Time4: 1
-  Time5: 3
+  Time5: 1
 --- !u!1 &715429432
 GameObject:
   m_ObjectHideFlags: 0

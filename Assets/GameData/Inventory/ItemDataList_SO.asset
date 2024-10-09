@@ -111,5 +111,5 @@ MonoBehaviour:
     itemSprits: {fileID: 21300000, guid: 7cebc95771ce3d342b891ef935445641, type: 3}
     itemText: "\u867D\u7136\u5DF2\u7ECF\u662F\u79FB\u52A8\u652F\u4ED8\u65F6\u4EE3\uFF0C\u4F46\u662F\u5728\u73B0\u91D1\u8FD8\u662F\u786C\u901A\u8D27\u3002"
   - itemName: 34
-    itemSprits: {fileID: 21300000, guid: f8e8082f8a5dee14aaf178002a99af40, type: 3}
+    itemSprits: {fileID: 21300000, guid: d887a92d87712fd4288765c7b3aadb94, type: 3}
     itemText: "\u5DE5\u4F5C\u624B\u673A\uFF0C\u5185\u542B\u654F\u611F\u4FE1\u606F\u548C\u884C\u4E1A\u79D8\u5BC6\uFF0C\u4E22\u4EBA\u90FD\u4E0D\u80FD\u4E22\u624B\u673A\u3002"
