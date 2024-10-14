@@ -623,7 +623,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 930e7b4dea24928429290cf8b62a1c32, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  startScene: 32
+  startScene: 29
   fadeCanvasGroup: {fileID: 466059554}
   fadeDuration: 0.15
   PLDuration: 0.2
