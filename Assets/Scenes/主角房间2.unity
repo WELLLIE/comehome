@@ -518,9 +518,9 @@ MonoBehaviour:
   packages: []
   itemNames: 
   dialogueSentences:
-  - "Z\u660F\u6C89\u7684\u7761\u7740\u4E86"
+  - "Z\u660F\u6C89\u7684\u7761\u7740\u4E86\u3002"
   names:
-  - "\u65C1\u8FB9"
+  - "\u65C1\u767D"
   eventName: 10
 --- !u!4 &532295245
 Transform:
@@ -803,7 +803,7 @@ MonoBehaviour:
   - "\u8C01\u5927\u534A\u591C\u7684\u641E\u8FD9\u4E2A\u554A\uFF0C\u9760\u3002"
   names:
   - 
-  - Z
+  - "\u4E3B\u89D2"
 --- !u!1 &905723993
 GameObject:
   m_ObjectHideFlags: 0

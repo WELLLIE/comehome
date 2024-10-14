@@ -102,7 +102,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: cfa5e9fbf74a75547b81d0073a5b36bd, type: 3}
   m_Name: PixelizeRenderFeature
   m_EditorClassIdentifier: 
-  m_Active: 1
+  m_Active: 0
   pixelizeMaterial: {fileID: 2100000, guid: 2f807f9f6be3e6644aa44170c1cbbb8d, type: 2}
   maxPixelSize: 0.0001
   fadeScale: 1
