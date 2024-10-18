@@ -18,6 +18,22 @@ namespace UI.PhoneUI
         [SerializeField]
         private SerializableStack panelHistory = new SerializableStack();
 
+        // 单例实例
+        public static PhoneManager Instance { get; private set; }
+
+        private void Awake()
+        {
+            if (Instance == null)
+            {
+                Instance = this;
+                DontDestroyOnLoad(gameObject); // 如果需要在场景切换时保持实例
+            }
+            else
+            {
+                Destroy(gameObject);
+            }
+        }
+
         public void OpenPhone()
         {
             // 如果PhonePanel已经存在，直接激活
@@ -63,6 +79,7 @@ namespace UI.PhoneUI
             }
         }
 
+        // 修改后的 ShowPanel 方法，接受 addToHistory 参数
         public void ShowPanel(string panelName, bool addToHistory = true)
         {
             if (currentPanel != null)
@@ -154,6 +171,52 @@ namespace UI.PhoneUI
             else
             {
                 Debug.LogWarning("Invalid PanelData for: " + (panelData != null ? panelData.panelName : "Unknown"));
+            }
+        }
+
+        /// <summary>
+        /// 根据信息编号加载特定的MessagePrefab
+        /// </summary>
+        /// <param name="infoNumber">信息编号</param>
+        public void LoadMessageByInfoNumber(string infoNumber)
+        {
+            // 调用 CallPanel 加载信息
+            CallPanel callPanel = GetPanel<CallPanel>("CallPanel");
+            if (callPanel != null)
+            {
+                callPanel.LoadMessageByInfoNumber(infoNumber);
+            }
+
+            // 调用 TextMessagePanel 加载信息
+            TextMessagePanel textMessagePanel = GetPanel<TextMessagePanel>("TextMessagePanel");
+            if (textMessagePanel != null)
+            {
+                textMessagePanel.LoadMessageByInfoNumber(infoNumber);
+            }
+
+            // 如果都没有找到对应的信息，记录警告
+            if (callPanel == null && textMessagePanel == null)
+            {
+                Debug.LogWarning($"No panel found that can load message with infoNumber: {infoNumber}");
+            }
+        }
+
+        /// <summary>
+        /// 泛型方法，根据面板名称和类型获取面板实例
+        /// </summary>
+        /// <typeparam name="T">面板的类型，继承自 UIPanelBase</typeparam>
+        /// <param name="panelName">面板的名称</param>
+        /// <returns>面板实例或 null</returns>
+        private T GetPanel<T>(string panelName) where T : UIPanelBase
+        {
+            if (uiPanels.TryGetValue(panelName, out GameObject panelObj))
+            {
+                return panelObj.GetComponent<T>();
+            }
+            else
+            {
+                Debug.LogWarning($"Panel {panelName} not found in uiPanels.");
+                return null;
             }
         }
     }

@@ -10,17 +10,26 @@ namespace UI.PhoneUI
         public TMP_Text senderNameText;
         public TMP_Text sendTimeText;
 
-        // Start is called before the first frame update
-        void Start()
-        {
+        [SerializeField]
+        private string infoNumber;
 
+        [SerializeField]
+        private bool loadImmediately;
+
+        public string InfoNumber => infoNumber;
+        public bool LoadImmediately => loadImmediately;
+
+        // 设置信息编号的方法
+        public void SetInfoNumber(string number)
+        {
+            infoNumber = number;
         }
 
-        // Update is called once per frame
-        void Update()
+        // 设置是否直接加载面板的方法
+        public void SetLoadImmediately(bool load)
         {
-
+            loadImmediately = load;
         }
+
     }
-
 }
