@@ -179,7 +179,7 @@ public class TransitionManager : Singleton<TransitionManager>, ISaveable
         }
         else if (pixelizeFeature != feature)
         {
-            Debug.LogWarning("另一个 PixelizeRenderFeature 尝试注册。");
+            //Debug.LogWarning("另一个 PixelizeRenderFeature 尝试注册。");
         }
         // 如果是同一个实例，什么都不做
     }
