@@ -34,6 +34,7 @@ public class state : package
     {
         appearObject.SetActive(true);
         disappearObject.SetActive(false);
+        EventHandler.CallAfterSceneLoadedEvent();
     }
     public override void Action(ItemName itemName)
     {
