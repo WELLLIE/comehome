@@ -255,7 +255,7 @@ GameObject:
   - component: {fileID: 622311354199657080}
   - component: {fileID: 6327671847946735026}
   m_Layer: 5
-  m_Name: YachtApp
+  m_Name: YachtPanel
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -452,7 +452,7 @@ GameObject:
   - component: {fileID: 954208143137293005}
   - component: {fileID: 5884887194047457354}
   m_Layer: 5
-  m_Name: FeishuApp
+  m_Name: CompanyQAPanel
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -832,7 +832,7 @@ GameObject:
   - component: {fileID: 6419491960622162150}
   - component: {fileID: 7922045945178572730}
   m_Layer: 5
-  m_Name: RemainderApp
+  m_Name: NotePanel
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0

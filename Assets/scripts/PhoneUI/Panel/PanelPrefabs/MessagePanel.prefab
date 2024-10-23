@@ -11,6 +11,7 @@ GameObject:
   - component: {fileID: 2965753688018159580}
   - component: {fileID: 2965753688018159582}
   - component: {fileID: 5983639344130803088}
+  - component: {fileID: 6586012044692386719}
   m_Layer: 5
   m_Name: MessagePanel
   m_TagString: Untagged
@@ -78,6 +79,23 @@ MonoBehaviour:
   m_FillOrigin: 0
   m_UseSpriteMesh: 0
   m_PixelsPerUnitMultiplier: 1
+--- !u!114 &6586012044692386719
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2965753688018159581}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6c2d3184659fbc04383101212aa403ee, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  phoneManager: {fileID: 0}
+  messageContainer: {fileID: 1803594835215047188}
+  ownMessagePrefab: {fileID: 3244415167953152368, guid: c55daeca357fc934593d1c4ed64d998a, type: 3}
+  otherMessagePrefab: {fileID: 7437647894610878350, guid: 4fa0abd3f8d7e624093f06921603eb12, type: 3}
+  excelFilePath: Assets/Data/Message/Message1.xlsx
 --- !u!1 &3965866910537160313
 GameObject:
   m_ObjectHideFlags: 0
@@ -343,8 +361,8 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0}
   m_AnchorMax: {x: 1, y: 1}
-  m_AnchoredPosition: {x: 0, y: -6.6400146}
-  m_SizeDelta: {x: 0, y: -273.27997}
+  m_AnchoredPosition: {x: 0, y: -37.58499}
+  m_SizeDelta: {x: 0, y: -335.17}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!222 &7405994284845311922
 CanvasRenderer:
@@ -372,7 +390,7 @@ MonoBehaviour:
     m_Top: 0
     m_Bottom: 0
   m_ChildAlignment: 1
-  m_Spacing: 5
+  m_Spacing: 28.7
   m_ChildForceExpandWidth: 1
   m_ChildForceExpandHeight: 0
   m_ChildControlWidth: 0

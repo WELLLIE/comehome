@@ -159,6 +159,7 @@ namespace UI.PhoneUI
         /// <param name="infoNumber">信息编号</param>
         public void LoadMessageByInfoNumber(string infoNumber)
         {
+
             if (loadedMessageInfoNumbers.Contains(infoNumber))
             {
                 Debug.Log($"MessagePrefab with infoNumber {infoNumber} 已经加载过。");
@@ -173,6 +174,13 @@ namespace UI.PhoneUI
             else
             {
                 Debug.LogWarning($"未找到信息编号为 {infoNumber} 的 MessageData。");
+            }
+
+            //刷新scrolview的尺寸
+            ScrollViewAutoResize autoResize = messageContainer.GetComponent<ScrollViewAutoResize>();
+            if (autoResize != null)
+            {
+                autoResize.UpdateContentSize();
             }
         }
     }
