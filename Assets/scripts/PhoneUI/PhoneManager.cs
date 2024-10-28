@@ -180,26 +180,40 @@ namespace UI.PhoneUI
         /// <param name="infoNumber">信息编号</param>
         public void LoadMessageByInfoNumber(string infoNumber)
         {
-            // 调用 CallPanel 加载信息
-            CallPanel callPanel = GetPanel<CallPanel>("CallPanel");
-            if (callPanel != null)
+            // 找到所有激活的 CallPanel 实例并加载信息
+            CallPanel[] callPanels = FindObjectsOfType<CallPanel>();
+            foreach (CallPanel callPanel in callPanels)
             {
                 callPanel.LoadMessageByInfoNumber(infoNumber);
             }
 
-            // 调用 TextMessagePanel 加载信息
-            TextMessagePanel textMessagePanel = GetPanel<TextMessagePanel>("TextMessagePanel");
-            if (textMessagePanel != null)
+            // 找到所有激活的 TextMessagePanel 实例并加载信息
+            TextMessagePanel[] textMessagePanels = FindObjectsOfType<TextMessagePanel>();
+            foreach (TextMessagePanel textMessagePanel in textMessagePanels)
             {
                 textMessagePanel.LoadMessageByInfoNumber(infoNumber);
             }
 
-            // 如果都没有找到对应的信息，记录警告
-            if (callPanel == null && textMessagePanel == null)
+            // 找到所有激活的 MessagePanel 实例并加载信息
+            MessagePanel[] messagePanels = FindObjectsOfType<MessagePanel>();
+            foreach (MessagePanel messagePanel in messagePanels)
             {
-                Debug.LogWarning($"No panel found that can load message with infoNumber: {infoNumber}");
+                messagePanel.LoadMessageByInfoNumber(infoNumber);
+            }
+
+            NoteMessagePanel[] noteMessagePanels = FindObjectsOfType<NoteMessagePanel>();
+            foreach (NoteMessagePanel noteMessagePanel in noteMessagePanels)
+            {
+                noteMessagePanel.LoadMessageByInfoNumber(infoNumber);
+            }
+
+            // 检查是否至少加载了一个面板信息
+            if (callPanels.Length == 0 && textMessagePanels.Length == 0 && messagePanels.Length == 0)
+            {
+                Debug.LogWarning($"No panels found that can load message with infoNumber: {infoNumber}");
             }
         }
+
 
         /// <summary>
         /// 泛型方法，根据面板名称和类型获取面板实例
