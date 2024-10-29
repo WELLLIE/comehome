@@ -204,7 +204,7 @@ MonoBehaviour:
   OnEventFinish:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 992406819}
+      - m_Target: {fileID: 1956003065}
         m_TargetAssemblyTypeName: UnityEngine.GameObject, UnityEngine
         m_MethodName: SetActive
         m_Mode: 6
@@ -1279,7 +1279,7 @@ Transform:
   m_LocalScale: {x: 1.117129, y: 1.1167041, z: 1.1167041}
   m_ConstrainProportionsScale: 0
   m_Children:
-  - {fileID: 992406820}
+  - {fileID: 1956003066}
   - {fileID: 354341199}
   - {fileID: 787654094}
   - {fileID: 532177306}
@@ -2566,7 +2566,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!61 &871638174
 BoxCollider2D:
   m_ObjectHideFlags: 0
@@ -3053,12 +3053,12 @@ Transform:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 992406819}
-  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
   m_LocalPosition: {x: 0, y: 0, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
-  m_Father: {fileID: 581637244}
+  m_Father: {fileID: 1956003066}
   m_RootOrder: 0
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!212 &992406822
@@ -5966,6 +5966,7 @@ MonoBehaviour:
   animator: {fileID: 1348450141}
   animatorcontroler: {fileID: 1348450138}
   littleboyrun: {fileID: 723403135}
+  gameObjecttrue: {fileID: 871638173}
 --- !u!4 &1863630150
 Transform:
   m_ObjectHideFlags: 0
@@ -6062,6 +6063,38 @@ RectTransform:
   m_AnchoredPosition: {x: -496.11, y: 67.784}
   m_SizeDelta: {x: 252.03, y: 50.92}
   m_Pivot: {x: 0.5, y: 0.5}
+--- !u!1 &1956003065
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1956003066}
+  m_Layer: 0
+  m_Name: "(1) \u5927\u5385\u8239\u5458\u524D \u6D88\u5931"
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &1956003066
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1956003065}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 992406820}
+  m_Father: {fileID: 581637244}
+  m_RootOrder: 0
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &2049581232
 GameObject:
   m_ObjectHideFlags: 0
