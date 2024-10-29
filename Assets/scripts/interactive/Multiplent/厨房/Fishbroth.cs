@@ -7,7 +7,6 @@ public class Fishbroth : MultipleInteractions
     public ItemName itemName;
     public GameObject Child;
     public GameObject gameObjectfalse;
-
     private void OnEnable()
     {
         EventHandler.AfterSceneLoadedEvent += OnAfterSceneLoadedEvent;
@@ -22,17 +21,17 @@ public class Fishbroth : MultipleInteractions
         if (isDone)
         {
             Child.SetActive(false);
-            gameObjectfalse.SetActive(false);
+            gameObject.SetActive(false);
         }
         else
         {
-            gameObjectfalse.SetActive(true);
+            gameObject.SetActive(true);
         }
     }
     protected override void ClickAction()
     {
         InventoryManager.Instance.AddItemName(itemName);
         Child.SetActive(false);
-        gameObjectfalse.SetActive(false);
+        gameObject.SetActive(false);
     }
 }
