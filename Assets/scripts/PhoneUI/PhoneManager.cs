@@ -207,6 +207,13 @@ namespace UI.PhoneUI
                 noteMessagePanel.LoadMessageByInfoNumber(infoNumber);
             }
 
+            //Call三级面板
+            CallMessagePanel[] callMessagePanels = FindObjectsOfType<CallMessagePanel>();
+            foreach (CallMessagePanel callMessagePanel in callMessagePanels)
+            {
+                callMessagePanel.LoadMessageByInfoNumber(infoNumber);
+            }
+
             // 检查是否至少加载了一个面板信息
             if (callPanels.Length == 0 && textMessagePanels.Length == 0 && messagePanels.Length == 0)
             {
