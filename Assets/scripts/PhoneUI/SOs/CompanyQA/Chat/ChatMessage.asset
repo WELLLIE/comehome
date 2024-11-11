@@ -10,8 +10,8 @@ MonoBehaviour:
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 858f736458d7ad648a29481f37f1c9ac, type: 3}
-  m_Name: TestPanel
+  m_Name: ChatMessage
   m_EditorClassIdentifier: 
-  panelName: TestPanel
-  panelPrefab: {fileID: 2965753688018159581, guid: f31227600361a1341b7352e7a07933da, type: 3}
+  panelName: ChatMessage
+  panelPrefab: {fileID: 2965753688018159581, guid: 9c5e5110d9375e341b713e95974a5567, type: 3}
   panelType: 3

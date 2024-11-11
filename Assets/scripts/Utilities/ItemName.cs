@@ -20,7 +20,7 @@ public enum Introduction
 
 public enum EventName//事件之名
 {
-    lost,drink,fishing,broadcast,getpurse,wonthegamble,depart, disappear,gamestart,end ,sleep,death
+    lost,drink,fishing,broadcast,getpurse,wonthegamble,depart, disappear,gamestart,end ,sleep,death,none
 }
 
 public enum BallName

@@ -8,9 +8,10 @@ public class two : DialogueManager
     public Animator animator;
     public oldwoman animatorcontroler;
     public littleboyrun littleboyrun;
+    public GameObject gameObjecttrue;
     public override void OnstartAction()
     {
-        gameObject.SetActive(true);
+        gameObjecttrue.SetActive(true);
     }
     public override void OnEndAction()
     { 

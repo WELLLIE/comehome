@@ -242,11 +242,9 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   phoneManager: {fileID: 0}
   Container: {fileID: 8237829097935205590}
-  bossString: 111
-  groupChatString: 111
-  bossPanel: 
+  bossPanel: QAMessage
   BossPrefab: {fileID: 7617420596714501081, guid: c8b5ae543ebb2c340b133ef01f732a16, type: 3}
-  groupChatPanel: 
+  groupChatPanel: ChatMessage
   groupChatPrefab: {fileID: 7617420596714501081, guid: ca9bcf063b0b1b94cb8319dc4dcc5841, type: 3}
 --- !u!1 &8359420591810867720
 GameObject:
