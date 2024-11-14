@@ -183,6 +183,18 @@ public class EventHandler
     {
         jiantouxiaoshi?.Invoke();
     }
+
+
+    public static event Action GetPhone;
+    public static void CallGetPhone()
+    {
+        GetPhone?.Invoke(); 
+    }
+    public static event Action OpenPhone;
+    public static void CallOpenPhone()
+    {
+        GetPhone?.Invoke();
+    }
     //public static event Action save;
     //public static void Callsave() 
     //{

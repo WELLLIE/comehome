@@ -1,11 +1,14 @@
 using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
+using UnityEngine.UI;
 
 public class EventManager : MonoBehaviour, ISaveable
 {
     private Dictionary<EventName, bool> EventStateDict = new Dictionary<EventName, bool>();
     private EventName nowEvent;
+    public GameObject Button;
+    public Button openButton;
 
     private void Start()
     {
@@ -17,12 +20,19 @@ public class EventManager : MonoBehaviour, ISaveable
     {
         EventHandler.AfterSceneLoadedEvent += OnAfterSceneLoadedEvent;
         EventHandler.PassEvent += OnPassEvent;
+        EventHandler.GetPhone += OnGetPhone;
     }
 
     private void OnDisable()
     {
         EventHandler.AfterSceneLoadedEvent -= OnAfterSceneLoadedEvent;
         EventHandler.PassEvent -= OnPassEvent;
+        EventHandler.GetPhone -= OnGetPhone;
+    }
+
+    private void OnGetPhone()
+    {
+        Button.SetActive(true);
     }
 
     private void OnAfterSceneLoadedEvent()

@@ -33,13 +33,17 @@ namespace UI.PhoneUI
                 Destroy(gameObject);
             }
         }
-
         public void OpenPhone()
         {
+            EventHandler.CallGameStateChangeEvent(GameState.Pause);
             // 如果PhonePanel已经存在，直接激活
             if (phonePanelInstance != null)
             {
-                phonePanelInstance.SetActive(true);
+                if (phonePanelInstance.activeSelf == false)
+                    phonePanelInstance.SetActive(true);
+                else
+                    ClosePhone();
+
             }
             else
             {
@@ -73,6 +77,7 @@ namespace UI.PhoneUI
 
         public void ClosePhone()
         {
+            EventHandler.CallGameStateChangeEvent(GameState.GamePlay);
             if (phonePanelInstance != null)
             {
                 phonePanelInstance.SetActive(false);
