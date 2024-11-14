@@ -1,6 +1,6 @@
 public enum ItemName
 {
-    none,hydrant,cup,hotwater,coldwater,warmwater,earthworm,manyfish,fish,strikeDesk,coarseSmoke,smallCigar,purse,scallions,emptyIceCream,pureMilk,beanCurd,egg,scallion,sugar,iceCream,Fishbroth,dart1,dart2,dart3,dice,Dicecups,chip,fishingrod,fishingline,fishhook,sausage,mouse,money,phone
+    none,hydrant,cup,hotwater,coldwater,warmwater,earthworm,manyfish,fish,strikeDesk,coarseSmoke,smallCigar,purse,scallions,emptyIceCream,pureMilk,beanCurd,egg,scallion,sugar,iceCream,Fishbroth,dart1,dart2,dart3,dice,Dicecups,chip,fishingrod,fishingline,fishhook,sausage,mouse,money,phone,phone2
 }
 
 public enum GameState
