@@ -1500,7 +1500,7 @@ Transform:
   m_GameObject: {fileID: 1292684443}
   m_LocalRotation: {x: 0, y: 0, z: 1, w: 0}
   m_LocalPosition: {x: -4.64, y: 0.08, z: 0}
-  m_LocalScale: {x: 0.15738012, y: 0.15738012, z: 0.15738012}
+  m_LocalScale: {x: 0.20494196, y: 0.20494196, z: 0.20494196}
   m_ConstrainProportionsScale: 0
   m_Children:
   - {fileID: 1871748298}
@@ -1730,12 +1730,14 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   dialogueManager: {fileID: 1247057358}
   packages: []
-  itemNames: 
+  itemNames: 00000000
   dialogueSentences:
   - "\u7EC8\u4E8E\u56DE\u6765\u4E86\u3002\u5E0C\u671B\u80FD\u4E00\u8DEF\u5E73\u5B89\u3002"
-  - "\u9760\u3002\u8001\u5B50\u7684\u94B1\u5305\u600E\u4E48\u4E22\u4E86\uFF0C\u91CC\u9762\u6709\u6211\u7684\u8239\u7968\u3001\u5DE5\u4F5C\u624B\u673A\u548C\u73B0\u91D1\u554A\u3002"
+  - "\u600E\u4E48\u5C31\u53EA\u5269\u6211\u7684\u751F\u6D3B\u624B\u673A\u4E86\uFF01"
+  - "\u9760\u3002\u8001\u5B50\u7684\u94B1\u5305\u53BB\u54EA\u91CC\u4E86\uFF0C\u91CC\u9762\u8FD8\u6709\u6211\u7684\u8239\u7968\u3001\u5DE5\u4F5C\u624B\u673A\u548C\u73B0\u91D1\u554A\u3002"
   - "\u6211\u5F97\u8D76\u7D27\u56DE\u63A5\u5F85\u5927\u5385\u95EE\u95EE\u6709\u4EC0\u4E48\u529E\u6CD5\u5417\u3002"
   names:
+  - Z
   - Z
   - Z
   - Z
