@@ -7,6 +7,7 @@ public class EventManager : MonoBehaviour, ISaveable
 {
     private Dictionary<EventName, bool> EventStateDict = new Dictionary<EventName, bool>();
     private EventName nowEvent;
+    private bool getphone;
     public GameObject Button;
     public Button openButton;
 
@@ -14,6 +15,10 @@ public class EventManager : MonoBehaviour, ISaveable
     {
         ISaveable saveable = this;
         saveable.SaveableRegister();
+        if(getphone)
+        {
+            Button.SetActive(true);
+        }
     }
 
     private void OnEnable()
@@ -33,6 +38,7 @@ public class EventManager : MonoBehaviour, ISaveable
     private void OnGetPhone()
     {
         Button.SetActive(true);
+        getphone = true;
     }
 
     private void OnAfterSceneLoadedEvent()
@@ -56,16 +62,20 @@ public class EventManager : MonoBehaviour, ISaveable
         GameSaveData saveData = new GameSaveData();
         saveData.EventStateDict = EventStateDict;
         saveData.nowEvent = nowEvent;
+        saveData.getphone = getphone;
         return saveData;
     }
     public void RestoreGameData(GameSaveData SaveData)
     {
         EventStateDict = SaveData.EventStateDict;
         nowEvent = SaveData.nowEvent;
+        getphone = SaveData.getphone;
     }
 
     public void ResetToInitialState()
     {
         EventStateDict.Clear();
+        getphone = false;
+        Button.SetActive(false);
     }
 }

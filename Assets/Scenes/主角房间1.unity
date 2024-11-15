@@ -299,8 +299,8 @@ Canvas:
   m_OverridePixelPerfect: 0
   m_SortingBucketNormalizedSize: 0
   m_AdditionalShaderChannelsFlag: 0
-  m_SortingLayerID: -142111975
-  m_SortingOrder: 5
+  m_SortingLayerID: 109300581
+  m_SortingOrder: 0
   m_TargetDisplay: 0
 --- !u!1 &92923857
 GameObject:

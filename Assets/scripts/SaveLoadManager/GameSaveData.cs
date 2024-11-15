@@ -13,4 +13,5 @@ public class GameSaveData
     public Dictionary<ItemName, bool> itemAvailableDict;
     public Dictionary<string, bool> interactiveStateDict;
     public Dictionary<string, bool> MultipleInteractionsDict;
+    public bool getphone;
 }

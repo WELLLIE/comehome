@@ -1,5 +1,6 @@
 using System.Collections.Generic;
 using UnityEngine;
+using static UnityEditor.Profiling.RawFrameDataView;
 
 namespace UI.PhoneUI
 {
@@ -20,6 +21,20 @@ namespace UI.PhoneUI
 
         // µ¥ÀýÊµÀý
         public static PhoneManager Instance { get; private set; }
+
+        private void OnEnable()
+        {
+            EventHandler.StartNewGameEvent += OnstarNewGameEvent;
+        }
+        private void OnDisable()
+        {
+            EventHandler.StartNewGameEvent -= OnstarNewGameEvent;
+        }
+
+        private void OnstarNewGameEvent()
+        {
+            ClosePhone();
+        }
 
         private void Awake()
         {
@@ -245,5 +260,6 @@ namespace UI.PhoneUI
                 return null;
             }
         }
+        
     }
 }

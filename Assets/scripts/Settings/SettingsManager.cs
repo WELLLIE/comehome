@@ -54,6 +54,7 @@ public class SettingsManager : MonoBehaviour
     public void gobacktomainMenu()
     {
         settingsPanel.SetActive(false);
+        EventHandler.CallBeforeSceneUnLoadEvent();
         EventHandler.CallBackTomainMenu();
         SaveLoadManager.Instance.Save();
     }
