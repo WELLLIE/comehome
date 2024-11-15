@@ -1545,8 +1545,8 @@ Canvas:
   m_OverridePixelPerfect: 0
   m_SortingBucketNormalizedSize: 0
   m_AdditionalShaderChannelsFlag: 0
-  m_SortingLayerID: 0
-  m_SortingOrder: 0
+  m_SortingLayerID: -142111975
+  m_SortingOrder: 1
   m_TargetDisplay: 0
 --- !u!224 &683885929
 RectTransform:
@@ -2597,7 +2597,7 @@ SpriteRenderer:
   m_AutoUVMaxAngle: 89
   m_LightmapParameters: {fileID: 0}
   m_SortingLayerID: 826748131
-  m_SortingLayer: 2
+  m_SortingLayer: 0
   m_SortingOrder: 0
   m_Sprite: {fileID: 21300000, guid: 60f97c857f66ff0469cfcb8d4b03fde7, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
